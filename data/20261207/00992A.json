@@ -1,0 +1,407 @@
+[
+  {
+    "stockCode": "3665",
+    "stockName": "貿聯-KY",
+    "shares": 1731000,
+    "weight": 6.5987,
+    "open": 1600,
+    "close": 1500,
+    "changePercent": -9.90990990990991
+  },
+  {
+    "stockCode": "2330",
+    "stockName": "台積電",
+    "shares": 1246000,
+    "weight": 6.4473,
+    "open": 2215,
+    "close": 2140,
+    "changePercent": -5.3097345132743365
+  },
+  {
+    "stockCode": "2383",
+    "stockName": "台光電",
+    "shares": 615000,
+    "weight": 6.2941,
+    "open": 4230,
+    "close": 4025,
+    "changePercent": -9.955257270693513
+  },
+  {
+    "stockCode": "3017",
+    "stockName": "奇鋐",
+    "shares": 921000,
+    "weight": 6.0203,
+    "open": 2715,
+    "close": 2570,
+    "changePercent": -9.98248686514886
+  },
+  {
+    "stockCode": "3037",
+    "stockName": "欣興",
+    "shares": 3032000,
+    "weight": 5.4702,
+    "open": 731,
+    "close": 710,
+    "changePercent": -9.898477157360407
+  },
+  {
+    "stockCode": "8996",
+    "stockName": "高力",
+    "shares": 1743000,
+    "weight": 5.2078,
+    "open": 1235,
+    "close": 1190,
+    "changePercent": -8.812260536398467
+  },
+  {
+    "stockCode": "2345",
+    "stockName": "智邦",
+    "shares": 1355000,
+    "weight": 4.8551,
+    "open": 1530,
+    "close": 1455,
+    "changePercent": -7.0287539936102235
+  },
+  {
+    "stockCode": "3008",
+    "stockName": "大立光",
+    "shares": 414000,
+    "weight": 4.1943,
+    "open": 4230,
+    "close": 4105,
+    "changePercent": -7.231638418079096
+  },
+  {
+    "stockCode": "6223",
+    "stockName": "旺矽",
+    "shares": 364000,
+    "weight": 4.1295,
+    "open": 4750,
+    "close": 4460,
+    "changePercent": -9.989909182643794
+  },
+  {
+    "stockCode": "2059",
+    "stockName": "川湖",
+    "shares": 242000,
+    "weight": 3.9948,
+    "open": 6875,
+    "close": 6555,
+    "changePercent": -9.084604715672677
+  },
+  {
+    "stockCode": "3443",
+    "stockName": "創意",
+    "shares": 252000,
+    "weight": 3.883,
+    "open": 6355,
+    "close": 6460,
+    "changePercent": -4.011887072808321
+  },
+  {
+    "stockCode": "1815",
+    "stockName": "富喬",
+    "shares": 12620868,
+    "weight": 3.6264,
+    "open": 120.5,
+    "close": 113,
+    "changePercent": -9.9601593625498
+  },
+  {
+    "stockCode": "3661",
+    "stockName": "世芯-KY",
+    "shares": 366000,
+    "weight": 3.5362,
+    "open": 4180,
+    "close": 4085,
+    "changePercent": -3.1990521327014214
+  },
+  {
+    "stockCode": "2454",
+    "stockName": "聯發科",
+    "shares": 371000,
+    "weight": 3.2702,
+    "open": 3775,
+    "close": 3725,
+    "changePercent": -3.2467532467532463
+  },
+  {
+    "stockCode": "1303",
+    "stockName": "南亞",
+    "shares": 5245000,
+    "weight": 3.1583,
+    "open": 252.5,
+    "close": 237,
+    "changePercent": -9.885931558935361
+  },
+  {
+    "stockCode": "2368",
+    "stockName": "金像電",
+    "shares": 1178000,
+    "weight": 2.341,
+    "open": 828,
+    "close": 782,
+    "changePercent": -9.90783410138249
+  },
+  {
+    "stockCode": "8046",
+    "stockName": "南電",
+    "shares": 1157000,
+    "weight": 1.9867,
+    "open": 718,
+    "close": 675,
+    "changePercent": -10
+  },
+  {
+    "stockCode": "5274",
+    "stockName": "信驊",
+    "shares": 68000,
+    "weight": 1.8893,
+    "open": 11815,
+    "close": 10955,
+    "changePercent": -9.72393901936547
+  },
+  {
+    "stockCode": "1560",
+    "stockName": "中砂",
+    "shares": 1098000,
+    "weight": 1.8578,
+    "open": 714,
+    "close": 715,
+    "changePercent": -3.247631935047361
+  },
+  {
+    "stockCode": "3189",
+    "stockName": "景碩",
+    "shares": 1334013,
+    "weight": 1.7623,
+    "open": 546,
+    "close": 520,
+    "changePercent": -9.878682842287695
+  },
+  {
+    "stockCode": "3653",
+    "stockName": "健策",
+    "shares": 141000,
+    "weight": 1.6464,
+    "open": 4890,
+    "close": 4590,
+    "changePercent": -10
+  },
+  {
+    "stockCode": "3491",
+    "stockName": "昇達科",
+    "shares": 360000,
+    "weight": 1.3352,
+    "open": 1515,
+    "close": 1470,
+    "changePercent": -9.25925925925926
+  },
+  {
+    "stockCode": "7769",
+    "stockName": "鴻勁",
+    "shares": 163000,
+    "weight": 1.2595,
+    "open": 3210,
+    "close": 3040,
+    "changePercent": -9.925925925925926
+  },
+  {
+    "stockCode": "3026",
+    "stockName": "禾伸堂",
+    "shares": 1118000,
+    "weight": 1.1928,
+    "open": 440,
+    "close": 419.5,
+    "changePercent": -9.97854077253219
+  },
+  {
+    "stockCode": "3081",
+    "stockName": "聯亞",
+    "shares": 298000,
+    "weight": 1.1394,
+    "open": 1610,
+    "close": 1505,
+    "changePercent": -9.880239520958083
+  },
+  {
+    "stockCode": "2408",
+    "stockName": "南亞科",
+    "shares": 1296000,
+    "weight": 1.0637,
+    "open": 350,
+    "close": 334,
+    "changePercent": -6.834030683403068
+  },
+  {
+    "stockCode": "6274",
+    "stockName": "台燿",
+    "shares": 533000,
+    "weight": 1.0104,
+    "open": 760,
+    "close": 746,
+    "changePercent": -9.903381642512077
+  },
+  {
+    "stockCode": "3711",
+    "stockName": "日月光投控",
+    "shares": 755000,
+    "weight": 1.0008,
+    "open": 554,
+    "close": 542,
+    "changePercent": -6.390328151986183
+  },
+  {
+    "stockCode": "2308",
+    "stockName": "台達電",
+    "shares": 350000,
+    "weight": 0.9616,
+    "open": 1160,
+    "close": 1080,
+    "changePercent": -10
+  },
+  {
+    "stockCode": "3264",
+    "stockName": "欣銓",
+    "shares": 2057000,
+    "weight": 0.8194,
+    "open": 167.5,
+    "close": 157,
+    "changePercent": -9.770114942528735
+  },
+  {
+    "stockCode": "6213",
+    "stockName": "聯茂",
+    "shares": 579000,
+    "weight": 0.7768,
+    "open": 558,
+    "close": 528,
+    "changePercent": -9.897610921501707
+  },
+  {
+    "stockCode": "8210",
+    "stockName": "勤誠",
+    "shares": 650000,
+    "weight": 0.7351,
+    "open": 469,
+    "close": 447,
+    "changePercent": -9.51417004048583
+  },
+  {
+    "stockCode": "8021",
+    "stockName": "尖點",
+    "shares": 870253,
+    "weight": 0.6037,
+    "open": 288,
+    "close": 273,
+    "changePercent": -9.900990099009901
+  },
+  {
+    "stockCode": "6669",
+    "stockName": "緯穎",
+    "shares": 140675,
+    "weight": 0.4992,
+    "open": 1520,
+    "close": 1440,
+    "changePercent": -7.096774193548387
+  },
+  {
+    "stockCode": "6139",
+    "stockName": "亞翔",
+    "shares": 351000,
+    "weight": 0.4886,
+    "open": 580,
+    "close": 558,
+    "changePercent": -8.223684210526317
+  },
+  {
+    "stockCode": "2357",
+    "stockName": "華碩",
+    "shares": 206000,
+    "weight": 0.3763,
+    "open": 764,
+    "close": 750,
+    "changePercent": -6.015037593984962
+  },
+  {
+    "stockCode": "3231",
+    "stockName": "緯創",
+    "shares": 1000000,
+    "weight": 0.3754,
+    "open": 160.5,
+    "close": 157,
+    "changePercent": -4.2682926829268295
+  },
+  {
+    "stockCode": "2404",
+    "stockName": "漢唐",
+    "shares": 166000,
+    "weight": 0.3705,
+    "open": 960,
+    "close": 945,
+    "changePercent": -3.076923076923077
+  },
+  {
+    "stockCode": "2455",
+    "stockName": "全新",
+    "shares": 419000,
+    "weight": 0.3338,
+    "open": 335,
+    "close": 313.5,
+    "changePercent": -9.913793103448276
+  },
+  {
+    "stockCode": "2344",
+    "stockName": "華邦電",
+    "shares": 1160000,
+    "weight": 0.3133,
+    "open": 114.5,
+    "close": 116,
+    "changePercent": -1.694915254237288
+  },
+  {
+    "stockCode": "2351",
+    "stockName": "順德",
+    "shares": 1075000,
+    "weight": 0.3088,
+    "open": 122.5,
+    "close": 115,
+    "changePercent": -8.366533864541832
+  },
+  {
+    "stockCode": "3044",
+    "stockName": "健鼎",
+    "shares": 260000,
+    "weight": 0.3065,
+    "open": 502,
+    "close": 477,
+    "changePercent": -7.3786407766990285
+  },
+  {
+    "stockCode": "8299",
+    "stockName": "群聯",
+    "shares": 76000,
+    "weight": 0.3062,
+    "open": 1735,
+    "close": 1750,
+    "changePercent": -0.5681818181818182
+  },
+  {
+    "stockCode": "2395",
+    "stockName": "研華",
+    "shares": 214000,
+    "weight": 0.3018,
+    "open": 609,
+    "close": 605,
+    "changePercent": -1.7857142857142856
+  },
+  {
+    "stockCode": "2376",
+    "stockName": "技嘉",
+    "shares": 505000,
+    "weight": 0.2988,
+    "open": 247,
+    "close": 240,
+    "changePercent": -7.156673114119923
+  }
+]
