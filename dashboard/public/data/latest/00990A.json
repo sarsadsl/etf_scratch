@@ -3,433 +3,264 @@
     "stockCode": "GOOGL",
     "stockName": "ALPHABET INC-CL A",
     "shares": 159480,
-    "weight": 5.4,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.03,
-    "isNew": false
+    "weight": 5.4
   },
   {
     "stockCode": "PANW",
     "stockName": "PALO ALTO NETWORKS INC",
     "shares": 85720,
-    "weight": 4.75,
-    "diffShares": 18720,
-    "diffSharesPercent": 27.94,
-    "diffWeight": 1.18,
-    "isNew": false
+    "weight": 4.75
   },
   {
     "stockCode": "2330",
     "stockName": "台積電",
     "shares": 518000,
     "weight": 4.21,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.01,
-    "isNew": false,
-    "open": 2215,
-    "close": 2140,
-    "changePercent": -5.3097345132743365
+    "open": 2125,
+    "close": 2130,
+    "changePercent": -0.46728971962616817
   },
   {
     "stockCode": "CRWD",
     "stockName": "CROWDSTRIKE HOLDINGS INC - A",
     "shares": 131263,
-    "weight": 4.17,
-    "diffShares": 15900,
-    "diffSharesPercent": 13.78,
-    "diffWeight": 0.55,
-    "isNew": false
+    "weight": 4.17
   },
   {
     "stockCode": "SNOW",
     "stockName": "SNOWFLAKE INC",
     "shares": 113600,
-    "weight": 3.96,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.24,
-    "isNew": false
+    "weight": 3.96
   },
   {
     "stockCode": "META",
     "stockName": "META PLATFORMS INC-CLASS A",
     "shares": 51160,
-    "weight": 3.8,
-    "diffShares": -6880,
-    "diffSharesPercent": -11.85,
-    "diffWeight": -0.4,
-    "isNew": false
+    "weight": 3.8
   },
   {
     "stockCode": "NET",
     "stockName": "CLOUDFLARE INC - CLASS A",
     "shares": 79260,
-    "weight": 3.61,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.19,
-    "isNew": false
+    "weight": 3.61
   },
   {
     "stockCode": "AMZN",
     "stockName": "AMAZON.COM INC",
     "shares": 118980,
-    "weight": 3.6,
-    "diffShares": -16680,
-    "diffSharesPercent": -12.3,
-    "diffWeight": -0.45,
-    "isNew": false
+    "weight": 3.6
   },
   {
     "stockCode": "PLTR",
     "stockName": "PALANTIR TECHNOLOGIES INC-A",
     "shares": 152542,
-    "weight": 3.22,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.02,
-    "isNew": false
+    "weight": 3.22
   },
   {
     "stockCode": "BE",
     "stockName": "BLOOM ENERGY CORP- A",
     "shares": 113887,
-    "weight": 2.91,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.08,
-    "isNew": false
+    "weight": 2.91
   },
   {
     "stockCode": "AVGO",
     "stockName": "BROADCOM INC",
     "shares": 73720,
-    "weight": 2.78,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.15,
-    "isNew": false
+    "weight": 2.78
   },
   {
     "stockCode": "SHOP",
     "stockName": "SHOPIFY INC - CLASS A",
     "shares": 162900,
-    "weight": 2.74,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.09,
-    "isNew": false
+    "weight": 2.74
   },
   {
     "stockCode": "2454",
     "stockName": "聯發科",
     "shares": 193000,
     "weight": 2.67,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.03,
-    "isNew": false,
-    "open": 3775,
-    "close": 3725,
-    "changePercent": -3.2467532467532463
+    "open": 3705,
+    "close": 3775,
+    "changePercent": 1.342281879194631
   },
   {
     "stockCode": "ANT",
     "stockName": "ANTHROPIC PBC-CL A",
     "shares": 177600,
-    "weight": 2.66,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.18,
-    "isNew": false
+    "weight": 2.66
   },
   {
     "stockCode": "4004",
     "stockName": "RESONAC HOLDINGS CORP",
     "shares": 246200,
-    "weight": 2.55,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.21,
-    "isNew": false
+    "weight": 2.55
   },
   {
     "stockCode": "FROG",
     "stockName": "JFROG LTD",
     "shares": 170308,
-    "weight": 2.43,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.09,
-    "isNew": false
+    "weight": 2.43
   },
   {
     "stockCode": "AMD",
     "stockName": "ADVANCED MICRO DEVICES",
     "shares": 42699,
-    "weight": 2.29,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.13,
-    "isNew": false
+    "weight": 2.29
   },
   {
     "stockCode": "LLY",
     "stockName": "ELI LILLY & CO",
     "shares": 13340,
-    "weight": 2.26,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.12,
-    "isNew": false
+    "weight": 2.26
   },
   {
     "stockCode": "3443",
     "stockName": "創意",
     "shares": 87000,
     "weight": 2.11,
-    "diffShares": 30000,
-    "diffSharesPercent": 52.63,
-    "diffWeight": 0.79,
-    "isNew": false,
-    "open": 6355,
-    "close": 6460,
-    "changePercent": -4.011887072808321
+    "open": 6375,
+    "close": 6390,
+    "changePercent": -1.08359133126935
   },
   {
     "stockCode": "3017",
     "stockName": "奇鋐",
     "shares": 190000,
     "weight": 1.95,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.07,
-    "isNew": false,
-    "open": 2715,
-    "close": 2570,
-    "changePercent": -9.98248686514886
+    "open": 2450,
+    "close": 2615,
+    "changePercent": 1.7509727626459144
   },
   {
     "stockCode": "MSFT",
     "stockName": "MICROSOFT CORP",
     "shares": 36120,
-    "weight": 1.93,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.02,
-    "isNew": false
+    "weight": 1.93
   },
   {
     "stockCode": "SMTC",
     "stockName": "SEMTECH CORP",
     "shares": 153600,
-    "weight": 1.92,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.09,
-    "isNew": false
+    "weight": 1.92
   },
   {
     "stockCode": "ANET",
     "stockName": "ARISTA NETWORKS INC",
     "shares": 78500,
-    "weight": 1.83,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.01,
-    "isNew": false
+    "weight": 1.83
   },
   {
     "stockCode": "4062",
     "stockName": "IBIDEN CO LTD",
     "shares": 399100,
-    "weight": 1.78,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.09,
-    "isNew": false
+    "weight": 1.78
   },
   {
     "stockCode": "6857",
     "stockName": "ADVANTEST CORP",
     "shares": 84800,
-    "weight": 1.75,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.06,
-    "isNew": false
+    "weight": 1.75
   },
   {
     "stockCode": "TTWO",
     "stockName": "TAKE-TWO INTERACTIVE SOFTWRE",
     "shares": 60200,
-    "weight": 1.66,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.07,
-    "isNew": false
+    "weight": 1.66
   },
   {
     "stockCode": "6787",
     "stockName": "MEIKO ELECTRONICS CO LTD",
     "shares": 199500,
-    "weight": 1.59,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.18,
-    "isNew": false
+    "weight": 1.59
   },
   {
     "stockCode": "MU",
     "stockName": "MICRON TECHNOLOGY INC",
     "shares": 16425,
-    "weight": 1.42,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.02,
-    "isNew": false
+    "weight": 1.42
   },
   {
     "stockCode": "APP",
     "stockName": "APPLOVIN CORP-CLASS A",
     "shares": 30080,
-    "weight": 1.38,
-    "diffShares": -32360,
-    "diffSharesPercent": -51.83,
-    "diffWeight": -1.51,
-    "isNew": false
+    "weight": 1.38
   },
   {
     "stockCode": "285A",
     "stockName": "KIOXIA HOLDINGS CORP",
     "shares": 187000,
-    "weight": 1.34,
-    "diffShares": 187000,
-    "diffWeight": 1.34,
-    "isNew": true
+    "weight": 1.34
   },
   {
     "stockCode": "3711",
     "stockName": "日月光投控",
     "shares": 614000,
     "weight": 1.28,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.02,
-    "isNew": false,
-    "open": 554,
-    "close": 542,
-    "changePercent": -6.390328151986183
+    "open": 524,
+    "close": 538,
+    "changePercent": -0.7380073800738007
   },
   {
     "stockCode": "2345",
     "stockName": "智邦",
     "shares": 210000,
     "weight": 1.18,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.08,
-    "isNew": false,
-    "open": 1530,
-    "close": 1455,
-    "changePercent": -7.0287539936102235
+    "open": 1450,
+    "close": 1510,
+    "changePercent": 3.7800687285223367
   },
   {
     "stockCode": "DELL",
     "stockName": "DELL TECHNOLOGIES -C",
     "shares": 25760,
-    "weight": 1.09,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.03,
-    "isNew": false
+    "weight": 1.09
   },
   {
     "stockCode": "8996",
     "stockName": "高力",
     "shares": 226000,
     "weight": 1.06,
-    "diffShares": 213000,
-    "diffSharesPercent": 1638.46,
-    "diffWeight": 1,
-    "isNew": false,
-    "open": 1235,
-    "close": 1190,
-    "changePercent": -8.812260536398467
+    "open": 1175,
+    "close": 1205,
+    "changePercent": 1.2605042016806722
   },
   {
     "stockCode": "U",
     "stockName": "UNITY SOFTWARE INC",
     "shares": 177300,
-    "weight": 1.05,
-    "diffShares": -256800,
-    "diffSharesPercent": -59.16,
-    "diffWeight": -1.48,
-    "isNew": false
+    "weight": 1.05
   },
   {
     "stockCode": "2383",
     "stockName": "台光電",
     "shares": 60000,
     "weight": 0.96,
-    "diffShares": 60000,
-    "diffWeight": 0.96,
-    "isNew": true,
-    "open": 4230,
-    "close": 4025,
-    "changePercent": -9.955257270693513
+    "open": 3835,
+    "close": 3980,
+    "changePercent": -1.1180124223602486
   },
   {
     "stockCode": "COHR",
     "stockName": "COHERENT CORP",
     "shares": 31500,
-    "weight": 0.91,
-    "diffShares": -32080,
-    "diffSharesPercent": -50.46,
-    "diffWeight": -1.07,
-    "isNew": false
+    "weight": 0.91
   },
   {
     "stockCode": "STX",
     "stockName": "SEAGATE TECHNOLOGY HOLDINGS",
     "shares": 10440,
-    "weight": 0.67,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.03,
-    "isNew": false
+    "weight": 0.67
   },
   {
     "stockCode": "OKTA",
     "stockName": "OKTA INC",
     "shares": 24244,
-    "weight": 0.66,
-    "diffShares": 18600,
-    "diffSharesPercent": 329.55,
-    "diffWeight": 0.51,
-    "isNew": false
+    "weight": 0.66
   },
   {
     "stockCode": "MRVL",
     "stockName": "MARVELL TECHNOLOGY INC",
     "shares": 27600,
-    "weight": 0.5,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.01,
-    "isNew": false
-  },
-  {
-    "stockCode": "ALAB",
-    "stockName": "ASTERA LABS INC",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -59200,
-    "diffWeight": -1.49,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
+    "weight": 0.5
   }
 ]
