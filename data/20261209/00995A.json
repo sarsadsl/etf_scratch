@@ -1,0 +1,488 @@
+[
+  {
+    "stockCode": "2330",
+    "stockName": "台灣積體電路製造",
+    "shares": 163000,
+    "weight": 9.75,
+    "open": 2110,
+    "close": 2120,
+    "changePercent": -0.4694835680751174
+  },
+  {
+    "stockCode": "2383",
+    "stockName": "台光電子材料",
+    "shares": 72000,
+    "weight": 8.24,
+    "open": 3890,
+    "close": 3915,
+    "changePercent": -1.6331658291457287
+  },
+  {
+    "stockCode": "2454",
+    "stockName": "聯發科技",
+    "shares": 70000,
+    "weight": 6.7,
+    "open": 3750,
+    "close": 3605,
+    "changePercent": -4.503311258278146
+  },
+  {
+    "stockCode": "3017",
+    "stockName": "奇鋐科技",
+    "shares": 80000,
+    "weight": 6.11,
+    "open": 2565,
+    "close": 2545,
+    "changePercent": -2.676864244741874
+  },
+  {
+    "stockCode": "3653",
+    "stockName": "健策精密工業",
+    "shares": 33000,
+    "weight": 5.19,
+    "open": 4640,
+    "close": 4640,
+    "changePercent": -4.918032786885246
+  },
+  {
+    "stockCode": "8046",
+    "stockName": "南亞電路板",
+    "shares": 170000,
+    "weight": 4.74,
+    "open": 660,
+    "close": 649,
+    "changePercent": -2.1116138763197587
+  },
+  {
+    "stockCode": "6223",
+    "stockName": "旺矽科技",
+    "shares": 38000,
+    "weight": 4.15,
+    "open": 4205,
+    "close": 4020,
+    "changePercent": -4.85207100591716
+  },
+  {
+    "stockCode": "3711",
+    "stockName": "日月光投資控股",
+    "shares": 217000,
+    "weight": 3.48,
+    "open": 525,
+    "close": 527,
+    "changePercent": -2.0446096654275094
+  },
+  {
+    "stockCode": "5274",
+    "stockName": "信驊科技",
+    "shares": 8800,
+    "weight": 3.38,
+    "open": 11045,
+    "close": 11435,
+    "changePercent": 1.961658493089612
+  },
+  {
+    "stockCode": "3037",
+    "stockName": "欣興電子",
+    "shares": 138000,
+    "weight": 3.24,
+    "open": 678,
+    "close": 670,
+    "changePercent": -1.03397341211226
+  },
+  {
+    "stockCode": "2308",
+    "stockName": "台達電子工業",
+    "shares": 93000,
+    "weight": 3.08,
+    "open": 1065,
+    "close": 1040,
+    "changePercent": -3.255813953488372
+  },
+  {
+    "stockCode": "3443",
+    "stockName": "創意電子",
+    "shares": 16000,
+    "weight": 2.83,
+    "open": 6360,
+    "close": 6695,
+    "changePercent": 4.773082942097027
+  },
+  {
+    "stockCode": "1303",
+    "stockName": "南亞塑膠工業",
+    "shares": 384000,
+    "weight": 2.71,
+    "open": 229.5,
+    "close": 239,
+    "changePercent": 2.355460385438972
+  },
+  {
+    "stockCode": "3665",
+    "stockName": "貿聯控股",
+    "shares": 63000,
+    "weight": 2.58,
+    "open": 1440,
+    "close": 1445,
+    "changePercent": 0.3472222222222222
+  },
+  {
+    "stockCode": "6669",
+    "stockName": "緯穎科技服務",
+    "shares": 50260,
+    "weight": 2.32,
+    "open": 1505,
+    "close": 1485,
+    "changePercent": -1.3289036544850499
+  },
+  {
+    "stockCode": "4958",
+    "stockName": "臻鼎科技控股",
+    "shares": 180000,
+    "weight": 2.08,
+    "open": 363.5,
+    "close": 354.5,
+    "changePercent": -3.1420765027322406
+  },
+  {
+    "stockCode": "6510",
+    "stockName": "中華精測科技",
+    "shares": 30000,
+    "weight": 2.05,
+    "open": 2340,
+    "close": 2280,
+    "changePercent": -2.771855010660981
+  },
+  {
+    "stockCode": "2368",
+    "stockName": "金像電子",
+    "shares": 80000,
+    "weight": 2.02,
+    "open": 760,
+    "close": 744,
+    "changePercent": -5.463786531130877
+  },
+  {
+    "stockCode": "2345",
+    "stockName": "智邦科技",
+    "shares": 50000,
+    "weight": 1.95,
+    "open": 1480,
+    "close": 1660,
+    "changePercent": 9.933774834437086
+  },
+  {
+    "stockCode": "3008",
+    "stockName": "大立光電",
+    "shares": 13000,
+    "weight": 1.67,
+    "open": 4150,
+    "close": 4290,
+    "changePercent": 1.4184397163120568
+  },
+  {
+    "stockCode": "2360",
+    "stockName": "致茂電子",
+    "shares": 39000,
+    "weight": 1.57,
+    "open": 1140,
+    "close": 1125,
+    "changePercent": -1.7467248908296942
+  },
+  {
+    "stockCode": "7769",
+    "stockName": "鴻勁",
+    "shares": 11000,
+    "weight": 1.28,
+    "open": 2995,
+    "close": 2990,
+    "changePercent": -0.9933774834437087
+  },
+  {
+    "stockCode": "3081",
+    "stockName": "聯亞光電工業",
+    "shares": 22000,
+    "weight": 1.25,
+    "open": 1625,
+    "close": 1695,
+    "changePercent": 2.416918429003021
+  },
+  {
+    "stockCode": "2449",
+    "stockName": "京元電子",
+    "shares": 170850,
+    "weight": 1.13,
+    "open": 175,
+    "close": 176.5,
+    "changePercent": 0
+  },
+  {
+    "stockCode": "8996",
+    "stockName": "高力熱處理工業",
+    "shares": 30000,
+    "weight": 1.06,
+    "open": 1170,
+    "close": 1220,
+    "changePercent": 1.2448132780082988
+  },
+  {
+    "stockCode": "6531",
+    "stockName": "愛普科技",
+    "shares": 53000,
+    "weight": 0.98,
+    "open": 495,
+    "close": 485.5,
+    "changePercent": -3.4791252485089466
+  },
+  {
+    "stockCode": "6415",
+    "stockName": "矽力杰",
+    "shares": 70000,
+    "weight": 0.86,
+    "open": 311,
+    "close": 306.5,
+    "changePercent": -1.7628205128205128
+  },
+  {
+    "stockCode": "6213",
+    "stockName": "聯茂電子",
+    "shares": 50000,
+    "weight": 0.78,
+    "open": 499,
+    "close": 524,
+    "changePercent": 1.9455252918287937
+  },
+  {
+    "stockCode": "3264",
+    "stockName": "欣銓科技",
+    "shares": 152000,
+    "weight": 0.77,
+    "open": 155,
+    "close": 153,
+    "changePercent": -3.1645569620253164
+  },
+  {
+    "stockCode": "3661",
+    "stockName": "世芯電子",
+    "shares": 9000,
+    "weight": 0.74,
+    "open": 4075,
+    "close": 4050,
+    "changePercent": -2.4096385542168677
+  },
+  {
+    "stockCode": "6147",
+    "stockName": "頎邦科技",
+    "shares": 160000,
+    "weight": 0.72,
+    "open": 125,
+    "close": 127.5,
+    "changePercent": -0.7782101167315175
+  },
+  {
+    "stockCode": "1326",
+    "stockName": "台灣化學纖維",
+    "shares": 400000,
+    "weight": 0.71,
+    "open": 61.2,
+    "close": 61.9,
+    "changePercent": 0.16181229773462785
+  },
+  {
+    "stockCode": "3189",
+    "stockName": "景碩科技",
+    "shares": 31000,
+    "weight": 0.66,
+    "open": 497.5,
+    "close": 483,
+    "changePercent": -3.4000000000000004
+  },
+  {
+    "stockCode": "8150",
+    "stockName": "南茂科技",
+    "shares": 300000,
+    "weight": 0.65,
+    "open": 68.9,
+    "close": 68,
+    "changePercent": -2.298850574712644
+  },
+  {
+    "stockCode": "2303",
+    "stockName": "聯華電子",
+    "shares": 210000,
+    "weight": 0.56,
+    "open": 87.3,
+    "close": 86.5,
+    "changePercent": -2.6996625421822267
+  },
+  {
+    "stockCode": "4770",
+    "stockName": "上品綜合工業股份有限公司",
+    "shares": 70000,
+    "weight": 0.5,
+    "open": 253,
+    "close": 253.5,
+    "changePercent": 3.6809815950920246
+  },
+  {
+    "stockCode": "2059",
+    "stockName": "川湖科技",
+    "shares": 2000,
+    "weight": 0.48,
+    "open": 6350,
+    "close": 6390,
+    "changePercent": -2.3682200152788386
+  },
+  {
+    "stockCode": "1560",
+    "stockName": "中國砂輪企業",
+    "shares": 16000,
+    "weight": 0.32,
+    "open": 705,
+    "close": 700,
+    "changePercent": 0
+  },
+  {
+    "stockCode": "6715",
+    "stockName": "嘉基科技",
+    "shares": 30000,
+    "weight": 0.3,
+    "open": 268.5,
+    "close": 259.5,
+    "changePercent": -5.978260869565218
+  },
+  {
+    "stockCode": "6274",
+    "stockName": "台燿科技",
+    "shares": 10000,
+    "weight": 0.28,
+    "open": 684,
+    "close": 651,
+    "changePercent": -6.0606060606060606
+  },
+  {
+    "stockCode": "8358",
+    "stockName": "金居開發",
+    "shares": 20000,
+    "weight": 0.2,
+    "open": 288,
+    "close": 280,
+    "changePercent": -3.614457831325301
+  },
+  {
+    "stockCode": "2885",
+    "stockName": "元大金融控股",
+    "shares": 112720,
+    "weight": 0.2,
+    "open": 61.9,
+    "close": 61.3,
+    "changePercent": -0.8090614886731393
+  },
+  {
+    "stockCode": "6187",
+    "stockName": "萬潤科技",
+    "shares": 5000,
+    "weight": 0.14,
+    "open": 748,
+    "close": 740,
+    "changePercent": -1.4647137150466045
+  },
+  {
+    "stockCode": "3044",
+    "stockName": "健鼎科技",
+    "shares": 10000,
+    "weight": 0.13,
+    "open": 534,
+    "close": 534,
+    "changePercent": 9.989701338825952
+  },
+  {
+    "stockCode": "6515",
+    "stockName": "穎崴科技",
+    "shares": 1000,
+    "weight": 0.11,
+    "open": 3485,
+    "close": 3415,
+    "changePercent": -2.008608321377331
+  },
+  {
+    "stockCode": "6805",
+    "stockName": "富世達股份有限公司",
+    "shares": 1000,
+    "weight": 0.06,
+    "open": 1555,
+    "close": 1560,
+    "changePercent": -3.7037037037037033
+  },
+  {
+    "stockCode": "5289",
+    "stockName": "宜鼎國際",
+    "shares": 438,
+    "weight": 0.01,
+    "open": 800,
+    "close": 781,
+    "changePercent": -2.981366459627329
+  },
+  {
+    "stockCode": "3450",
+    "stockName": "聯鈞光電",
+    "shares": 1000,
+    "weight": 0.01,
+    "open": 285,
+    "close": 288,
+    "changePercent": -0.6896551724137931
+  },
+  {
+    "stockCode": "2327",
+    "stockName": "國巨*",
+    "shares": 1000,
+    "weight": 0.01,
+    "open": 353,
+    "close": 356,
+    "changePercent": -0.5586592178770949
+  },
+  {
+    "stockCode": "2455",
+    "stockName": "全新光電科技",
+    "shares": 1000,
+    "weight": 0.01,
+    "open": 324.5,
+    "close": 324,
+    "changePercent": -2.556390977443609
+  },
+  {
+    "stockCode": "2472",
+    "stockName": "立隆電子工業",
+    "shares": 2000,
+    "weight": 0.01,
+    "open": 141,
+    "close": 139.5,
+    "changePercent": -1.7605633802816902
+  },
+  {
+    "stockCode": "2486",
+    "stockName": "一詮精密工業",
+    "shares": 1000,
+    "weight": 0,
+    "open": 135,
+    "close": 138,
+    "changePercent": 0
+  },
+  {
+    "stockCode": "2313",
+    "stockName": "華通電腦",
+    "shares": 1000,
+    "weight": 0,
+    "open": 217.5,
+    "close": 214.5,
+    "changePercent": -4.241071428571429
+  },
+  {
+    "stockCode": "2344",
+    "stockName": "華邦電子",
+    "shares": 1000,
+    "weight": 0,
+    "open": 108,
+    "close": 109,
+    "changePercent": -1.8018018018018018
+  }
+]
