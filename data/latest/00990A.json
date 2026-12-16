@@ -4,9 +4,9 @@
     "stockName": "META PLATFORMS INC-CLASS A",
     "shares": 75040,
     "weight": 6.53,
-    "diffShares": 11200,
-    "diffSharesPercent": 17.54,
-    "diffWeight": 1.4,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -14,9 +14,9 @@
     "stockName": "ANTHROPIC PBC-CL A",
     "shares": 358600,
     "weight": 5.84,
-    "diffShares": 47400,
-    "diffSharesPercent": 15.23,
-    "diffWeight": 1.29,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -26,7 +26,7 @@
     "weight": 5.62,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.06,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -34,9 +34,9 @@
     "stockName": "PALO ALTO NETWORKS INC",
     "shares": 94440,
     "weight": 5.37,
-    "diffShares": 8720,
-    "diffSharesPercent": 10.17,
-    "diffWeight": 0.55,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -46,7 +46,7 @@
     "weight": 4.64,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -54,9 +54,9 @@
     "stockName": "SHOPIFY INC - CLASS A",
     "shares": 214000,
     "weight": 4.64,
-    "diffShares": 23800,
-    "diffSharesPercent": 12.51,
-    "diffWeight": 1.02,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -64,9 +64,9 @@
     "stockName": "CLOUDFLARE INC - CLASS A",
     "shares": 108860,
     "weight": 4.48,
-    "diffShares": 18640,
-    "diffSharesPercent": 20.66,
-    "diffWeight": 0.59,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -76,7 +76,7 @@
     "weight": 4.17,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.07,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -94,9 +94,9 @@
     "stockName": "APPLOVIN CORP-CLASS A",
     "shares": 70480,
     "weight": 4.02,
-    "diffShares": 8560,
-    "diffSharesPercent": 13.82,
-    "diffWeight": 0.68,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -106,7 +106,7 @@
     "weight": 3.98,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.2,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -116,7 +116,7 @@
     "weight": 3.94,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.05,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -124,9 +124,9 @@
     "stockName": "BROADCOM INC",
     "shares": 84680,
     "weight": 3.89,
-    "diffShares": 10960,
-    "diffSharesPercent": 14.87,
-    "diffWeight": 1.01,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -134,22 +134,22 @@
     "stockName": "台積電",
     "shares": 451000,
     "weight": 3.69,
-    "diffShares": -67000,
-    "diffSharesPercent": -12.93,
-    "diffWeight": -0.41,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 2045,
-    "close": 2050,
-    "changePercent": 1.9900497512437811
+    "open": 2000,
+    "close": 2000,
+    "changePercent": -2.4390243902439024
   },
   {
     "stockCode": "RBLX",
     "stockName": "ROBLOX CORP -CLASS A",
     "shares": 382900,
     "weight": 3.57,
-    "diffShares": 113900,
-    "diffSharesPercent": 42.34,
-    "diffWeight": 1.24,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -159,7 +159,7 @@
     "weight": 2.93,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.1,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -169,7 +169,7 @@
     "weight": 2.66,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.06,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -179,7 +179,7 @@
     "weight": 2.35,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.06,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -187,9 +187,9 @@
     "stockName": "UNITY SOFTWARE INC",
     "shares": 325100,
     "weight": 2.13,
-    "diffShares": 147800,
-    "diffSharesPercent": 83.36,
-    "diffWeight": 0.95,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -197,9 +197,9 @@
     "stockName": "NETSKOPE INC-CL A",
     "shares": 466300,
     "weight": 2.02,
-    "diffShares": 229900,
-    "diffSharesPercent": 97.25,
-    "diffWeight": 1.02,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -209,7 +209,7 @@
     "weight": 1.96,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.07,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -217,9 +217,9 @@
     "stockName": "OKTA INC",
     "shares": 70844,
     "weight": 1.84,
-    "diffShares": 9800,
-    "diffSharesPercent": 16.05,
-    "diffWeight": 0.27,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -229,7 +229,7 @@
     "weight": 1.65,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.08,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -239,7 +239,7 @@
     "weight": 1.6,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.1,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -247,44 +247,45 @@
     "stockName": "CISCO SYSTEMS INC",
     "shares": 73800,
     "weight": 1.16,
-    "diffShares": 73800,
-    "diffWeight": 1.16,
-    "isNew": true
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
+    "isNew": false
   },
   {
     "stockCode": "2454",
     "stockName": "聯發科",
     "shares": 81000,
     "weight": 1.12,
-    "diffShares": -112000,
-    "diffSharesPercent": -58.03,
-    "diffWeight": -1.48,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 3560,
-    "close": 3450,
-    "changePercent": -1.0043041606886656
+    "open": 3395,
+    "close": 3355,
+    "changePercent": -2.753623188405797
   },
   {
     "stockCode": "3443",
     "stockName": "創意",
     "shares": 45000,
     "weight": 1.08,
-    "diffShares": -42000,
-    "diffSharesPercent": -48.28,
-    "diffWeight": -1.1,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 5620,
-    "close": 5985,
-    "changePercent": 1.183431952662722
+    "open": 5780,
+    "close": 6005,
+    "changePercent": 0.3341687552213868
   },
   {
     "stockCode": "AMD",
     "stockName": "ADVANCED MICRO DEVICES",
     "shares": 19659,
     "weight": 1.06,
-    "diffShares": -23040,
-    "diffSharesPercent": -53.96,
-    "diffWeight": -1.25,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -294,124 +295,20 @@
     "weight": 1.05,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1205,
-    "close": 1165,
-    "changePercent": -4.11522633744856
+    "open": 1165,
+    "close": 1100,
+    "changePercent": -5.579399141630901
   },
   {
     "stockCode": "RPRX",
     "stockName": "ROYALTY PHARMA PLC- CL A",
     "shares": 88800,
     "weight": 0.81,
-    "diffShares": 88800,
-    "diffWeight": 0.81,
-    "isNew": true
-  },
-  {
-    "stockCode": "3711",
-    "stockName": "日月光投控",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -614000,
-    "diffWeight": -1.21,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true,
-    "open": 513,
-    "close": 504,
-    "changePercent": 2.857142857142857
-  },
-  {
-    "stockCode": "DDOG",
-    "stockName": "DATADOG INC - CLASS A",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -47200,
-    "diffWeight": -1.08,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
-  },
-  {
-    "stockCode": "4004",
-    "stockName": "RESONAC HOLDINGS CORP",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -100200,
-    "diffWeight": -1.06,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
-  },
-  {
-    "stockCode": "4062",
-    "stockName": "IBIDEN CO LTD",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -238100,
-    "diffWeight": -1.04,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
-  },
-  {
-    "stockCode": "COHR",
-    "stockName": "COHERENT CORP",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -31500,
-    "diffWeight": -0.94,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
-  },
-  {
-    "stockCode": "SMTC",
-    "stockName": "SEMTECH CORP",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -71600,
-    "diffWeight": -0.92,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
-  },
-  {
-    "stockCode": "2383",
-    "stockName": "台光電",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -60000,
-    "diffWeight": -0.88,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true,
-    "open": 3700,
-    "close": 3660,
-    "changePercent": 1.9498607242339834
-  },
-  {
-    "stockCode": "6787",
-    "stockName": "MEIKO ELECTRONICS CO LTD",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -111900,
-    "diffWeight": -0.84,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
-  },
-  {
-    "stockCode": "STX",
-    "stockName": "SEAGATE TECHNOLOGY HOLDINGS",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -10440,
-    "diffWeight": -0.69,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
+    "isNew": false
   }
 ]
