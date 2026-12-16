@@ -6,11 +6,11 @@
     "weight": 10.91,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.5,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 2045,
-    "close": 2050,
-    "changePercent": 1.9900497512437811
+    "open": 2000,
+    "close": 2000,
+    "changePercent": -2.4390243902439024
   },
   {
     "stockCode": "2454",
@@ -19,11 +19,11 @@
     "weight": 6.46,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.23,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 3560,
-    "close": 3450,
-    "changePercent": -1.0043041606886656
+    "open": 3395,
+    "close": 3355,
+    "changePercent": -2.753623188405797
   },
   {
     "stockCode": "2383",
@@ -32,11 +32,11 @@
     "weight": 6.03,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.08,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 3700,
-    "close": 3660,
-    "changePercent": 1.9498607242339834
+    "open": 3640,
+    "close": 3550,
+    "changePercent": -3.0054644808743167
   },
   {
     "stockCode": "1303",
@@ -45,11 +45,11 @@
     "weight": 4.13,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.39,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 228.5,
-    "close": 201.5,
-    "changePercent": -9.438202247191011
+    "open": 195,
+    "close": 186.5,
+    "changePercent": -7.444168734491314
   },
   {
     "stockCode": "2059",
@@ -58,11 +58,11 @@
     "weight": 3.46,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 5870,
-    "close": 5830,
-    "changePercent": -0.7659574468085106
+    "open": 5605,
+    "close": 5540,
+    "changePercent": -4.974271012006861
   },
   {
     "stockCode": "3653",
@@ -71,11 +71,11 @@
     "weight": 3.41,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.51,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 4925,
-    "close": 5025,
-    "changePercent": 6.461864406779661
+    "open": 4990,
+    "close": 4800,
+    "changePercent": -4.477611940298507
   },
   {
     "stockCode": "2317",
@@ -84,11 +84,11 @@
     "weight": 3.11,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.15,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 209,
-    "close": 209,
-    "changePercent": 1.4563106796116505
+    "open": 206,
+    "close": 206,
+    "changePercent": -1.4354066985645932
   },
   {
     "stockCode": "3037",
@@ -97,11 +97,11 @@
     "weight": 3.1,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.07,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 611,
-    "close": 605,
-    "changePercent": 0.16556291390728478
+    "open": 599,
+    "close": 564,
+    "changePercent": -6.776859504132231
   },
   {
     "stockCode": "6213",
@@ -110,11 +110,11 @@
     "weight": 2.94,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.37,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 455,
-    "close": 430,
-    "changePercent": -7.127429805615551
+    "open": 420,
+    "close": 428,
+    "changePercent": -0.46511627906976744
   },
   {
     "stockCode": "3711",
@@ -123,11 +123,11 @@
     "weight": 2.75,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.1,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 513,
-    "close": 504,
-    "changePercent": 2.857142857142857
+    "open": 496,
+    "close": 482.5,
+    "changePercent": -4.265873015873016
   },
   {
     "stockCode": "3044",
@@ -136,11 +136,11 @@
     "weight": 2.69,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 491,
-    "close": 485.5,
-    "changePercent": 0.7261410788381742
+    "open": 478.5,
+    "close": 474.5,
+    "changePercent": -2.265705458290422
   },
   {
     "stockCode": "2308",
@@ -149,11 +149,11 @@
     "weight": 2.68,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.06,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 979,
-    "close": 940,
-    "changePercent": -1.5706806282722512
+    "open": 916,
+    "close": 919,
+    "changePercent": -2.2340425531914896
   },
   {
     "stockCode": "3017",
@@ -162,11 +162,11 @@
     "weight": 2.59,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 2310,
-    "close": 2335,
-    "changePercent": 2.1881838074398248
+    "open": 2265,
+    "close": 2205,
+    "changePercent": -5.567451820128479
   },
   {
     "stockCode": "3443",
@@ -175,11 +175,11 @@
     "weight": 2.5,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.08,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 5620,
-    "close": 5985,
-    "changePercent": 1.183431952662722
+    "open": 5780,
+    "close": 6005,
+    "changePercent": 0.3341687552213868
   },
   {
     "stockCode": "2408",
@@ -188,11 +188,11 @@
     "weight": 2.08,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.03,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 310,
-    "close": 286.5,
-    "changePercent": -5.445544554455446
+    "open": 281,
+    "close": 278.5,
+    "changePercent": -2.7923211169284468
   },
   {
     "stockCode": "2368",
@@ -201,11 +201,11 @@
     "weight": 1.95,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.14,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 634,
-    "close": 640,
-    "changePercent": -1.2345679012345678
+    "open": 630,
+    "close": 623,
+    "changePercent": -2.65625
   },
   {
     "stockCode": "3008",
@@ -214,11 +214,11 @@
     "weight": 1.91,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 4030,
-    "close": 3915,
-    "changePercent": 0.5134788189987163
+    "open": 3880,
+    "close": 3875,
+    "changePercent": -1.0217113665389528
   },
   {
     "stockCode": "3231",
@@ -227,11 +227,11 @@
     "weight": 1.83,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 151.5,
-    "close": 146.5,
-    "changePercent": -1.6778523489932886
+    "open": 145.5,
+    "close": 141,
+    "changePercent": -3.754266211604096
   },
   {
     "stockCode": "2891",
@@ -240,11 +240,11 @@
     "weight": 1.68,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 57,
-    "close": 57.2,
-    "changePercent": 0.3508771929824561
+    "open": 56.1,
+    "close": 55.3,
+    "changePercent": -3.3216783216783217
   },
   {
     "stockCode": "5274",
@@ -253,7 +253,7 @@
     "weight": 1.66,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.07,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -263,7 +263,7 @@
     "weight": 1.64,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.17,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -273,11 +273,11 @@
     "weight": 1.48,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.09,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 263.5,
-    "close": 265,
-    "changePercent": 1.338432122370937
+    "open": 265,
+    "close": 258.5,
+    "changePercent": -2.4528301886792456
   },
   {
     "stockCode": "7769",
@@ -286,11 +286,11 @@
     "weight": 1.42,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 2830,
-    "close": 2685,
-    "changePercent": -2.3636363636363638
+    "open": 2610,
+    "close": 2585,
+    "changePercent": -3.7243947858473
   },
   {
     "stockCode": "2344",
@@ -299,11 +299,11 @@
     "weight": 1.4,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.06,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 103.5,
-    "close": 96.4,
-    "changePercent": -4.554455445544554
+    "open": 94.7,
+    "close": 93.5,
+    "changePercent": -3.0082987551867215
   },
   {
     "stockCode": "2884",
@@ -312,11 +312,11 @@
     "weight": 1.39,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.08,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 38.65,
-    "close": 38.25,
-    "changePercent": -2.1739130434782608
+    "open": 38.25,
+    "close": 37.6,
+    "changePercent": -1.6993464052287583
   },
   {
     "stockCode": "6223",
@@ -325,7 +325,7 @@
     "weight": 1.36,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.08,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -335,11 +335,11 @@
     "weight": 1.33,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 85.3,
-    "close": 82.5,
-    "changePercent": -1.079136690647482
+    "open": 82,
+    "close": 79.7,
+    "changePercent": -3.3939393939393936
   },
   {
     "stockCode": "6274",
@@ -348,7 +348,7 @@
     "weight": 1.25,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.08,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -358,11 +358,11 @@
     "weight": 1.21,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.08,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 430,
-    "close": 418,
-    "changePercent": -2.2222222222222223
+    "open": 407,
+    "close": 389,
+    "changePercent": -6.937799043062201
   },
   {
     "stockCode": "2345",
@@ -371,11 +371,11 @@
     "weight": 1.17,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.09,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1595,
-    "close": 1655,
-    "changePercent": 7.81758957654723
+    "open": 1620,
+    "close": 1585,
+    "changePercent": -4.229607250755287
   },
   {
     "stockCode": "2376",
@@ -384,11 +384,11 @@
     "weight": 1.09,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.1,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 222.5,
-    "close": 209,
-    "changePercent": -7.52212389380531
+    "open": 209.5,
+    "close": 204,
+    "changePercent": -2.3923444976076556
   },
   {
     "stockCode": "3036",
@@ -397,11 +397,11 @@
     "weight": 1.07,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.12,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 166,
-    "close": 166.5,
-    "changePercent": 1.524390243902439
+    "open": 164.5,
+    "close": 161.5,
+    "changePercent": -3.003003003003003
   },
   {
     "stockCode": "3529",
@@ -410,7 +410,7 @@
     "weight": 0.94,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.15,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -420,11 +420,11 @@
     "weight": 0.92,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.14,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 549,
-    "close": 516,
-    "changePercent": -6.6907775768535265
+    "open": 509,
+    "close": 483.5,
+    "changePercent": -6.2984496124031
   },
   {
     "stockCode": "3026",
@@ -433,11 +433,11 @@
     "weight": 0.89,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.06,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 358.5,
-    "close": 329,
-    "changePercent": -6.79886685552408
+    "open": 324.5,
+    "close": 328,
+    "changePercent": -0.303951367781155
   },
   {
     "stockCode": "6669",
@@ -446,11 +446,11 @@
     "weight": 0.79,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1425,
-    "close": 1395,
-    "changePercent": -0.35714285714285715
+    "open": 1390,
+    "close": 1370,
+    "changePercent": -1.7921146953405016
   },
   {
     "stockCode": "2360",
@@ -459,11 +459,11 @@
     "weight": 0.77,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 979,
-    "close": 991,
-    "changePercent": -1.881188118811881
+    "open": 981,
+    "close": 941,
+    "changePercent": -5.045408678102927
   },
   {
     "stockCode": "2327",
@@ -472,11 +472,11 @@
     "weight": 0.73,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 340,
-    "close": 324,
-    "changePercent": -2.1148036253776437
+    "open": 326.5,
+    "close": 330,
+    "changePercent": 1.8518518518518516
   },
   {
     "stockCode": "6515",
@@ -485,11 +485,11 @@
     "weight": 0.72,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 3175,
-    "close": 3080,
-    "changePercent": -2.9921259842519685
+    "open": 2975,
+    "close": 2940,
+    "changePercent": -4.545454545454546
   },
   {
     "stockCode": "8299",
@@ -498,7 +498,7 @@
     "weight": 0.7,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -518,11 +518,11 @@
     "weight": 0.65,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1295,
-    "close": 1315,
-    "changePercent": 1.5444015444015444
+    "open": 1285,
+    "close": 1230,
+    "changePercent": -6.4638783269961975
   },
   {
     "stockCode": "3293",
@@ -531,7 +531,7 @@
     "weight": 0.62,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.03,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -541,7 +541,7 @@
     "weight": 0.52,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false
   },
   {
@@ -551,11 +551,11 @@
     "weight": 0.51,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1395,
-    "close": 1340,
-    "changePercent": -4.6263345195729535
+    "open": 1325,
+    "close": 1275,
+    "changePercent": -4.850746268656716
   },
   {
     "stockCode": "8996",
@@ -564,11 +564,11 @@
     "weight": 0.48,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1205,
-    "close": 1165,
-    "changePercent": -4.11522633744856
+    "open": 1165,
+    "close": 1100,
+    "changePercent": -5.579399141630901
   },
   {
     "stockCode": "5904",
