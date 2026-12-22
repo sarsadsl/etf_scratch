@@ -38,23 +38,85 @@ function getTradingDate() {
 }
 
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/120.0.0.0 Safari/537.36';
+const PAGE_LOAD_TIMEOUT_MS = 60000;
+const DOWNLOAD_TIMEOUT_MS = 60000;
+const DOWNLOAD_MAX_ATTEMPTS = 2;
 
 // ─── CDP 下載工具 ─────────────────────────────────────────────
-function cdpDownloadPromise(client, timeoutMs = 30000) {
-  return new Promise((resolve, reject) => {
-    const timer = setTimeout(() => {
-      client.off('Browser.downloadWillBegin', onBegin);
-      client.off('Browser.downloadProgress', onProgress);
-      reject(new Error('CDP download timeout'));
-    }, timeoutMs);
-    const onBegin = ({ suggestedFilename }) => console.log(`    begin: ${suggestedFilename}`);
-    const onProgress = ({ state }) => {
-      if (state === 'completed') { clearTimeout(timer); client.off('Browser.downloadWillBegin', onBegin); client.off('Browser.downloadProgress', onProgress); resolve(); }
-      if (state === 'canceled')  { clearTimeout(timer); reject(new Error('Download canceled')); }
-    };
-    client.on('Browser.downloadWillBegin', onBegin);
-    client.on('Browser.downloadProgress', onProgress);
+function cdpDownloadPromise(client, timeoutMs = DOWNLOAD_TIMEOUT_MS) {
+  let timer;
+  let settled = false;
+  let downloadStarted = false;
+  let resolvePromise;
+  let rejectPromise;
+  const promise = new Promise((resolve, reject) => {
+    resolvePromise = resolve;
+    rejectPromise = reject;
   });
+  const cleanup = () => {
+    clearTimeout(timer);
+    client.off('Browser.downloadWillBegin', onBegin);
+    client.off('Browser.downloadProgress', onProgress);
+  };
+  const finish = (settle, value) => {
+    if (settled) return;
+    settled = true;
+    cleanup();
+    settle(value);
+  };
+  const onBegin = ({ suggestedFilename }) => {
+    downloadStarted = true;
+    console.log(`    begin: ${suggestedFilename}`);
+  };
+  const onProgress = ({ state }) => {
+    if (state === 'completed') finish(resolvePromise, true);
+    if (state === 'canceled') {
+      const error = new Error('Download canceled');
+      error.downloadStarted = downloadStarted;
+      finish(rejectPromise, error);
+    }
+  };
+  client.on('Browser.downloadWillBegin', onBegin);
+  client.on('Browser.downloadProgress', onProgress);
+  timer = setTimeout(() => {
+    const error = new Error('CDP download timeout');
+    error.code = 'CDP_DOWNLOAD_TIMEOUT';
+    error.downloadStarted = downloadStarted;
+    finish(rejectPromise, error);
+  }, timeoutMs);
+  return {
+    promise,
+    cancel: () => finish(resolvePromise, false),
+  };
+}
+
+async function clickAndWaitForDownload(client, clickExport, label) {
+  for (let attempt = 1; attempt <= DOWNLOAD_MAX_ATTEMPTS; attempt++) {
+    const download = cdpDownloadPromise(client);
+    const downloadResult = download.promise.then(
+      () => ({ ok: true }),
+      error => ({ ok: false, error }),
+    );
+    try {
+      const clicked = await clickExport();
+      if (!clicked) {
+        download.cancel();
+        return null;
+      }
+      console.log(`  click: ${clicked}`);
+      const result = await downloadResult;
+      if (!result.ok) throw result.error;
+      return clicked;
+    } catch (error) {
+      download.cancel();
+      if (error.code === 'CDP_DOWNLOAD_TIMEOUT' && !error.downloadStarted && attempt < DOWNLOAD_MAX_ATTEMPTS) {
+        console.warn(`  ${label}: no download started; retrying export (${attempt + 1}/${DOWNLOAD_MAX_ATTEMPTS})`);
+        continue;
+      }
+      throw error;
+    }
+  }
+  return null;
 }
 
 function latestUntaggedFile(dir) {
@@ -90,21 +152,18 @@ async function downloadFsitc(dir, page, client) {
     const url = `https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=${t.ezmCode}`;
     console.log(`[統一] ${t.code}: 載入 ${url}`);
     try {
-      const dlP = cdpDownloadPromise(client, 30000);
-      await page.goto(url, { waitUntil: 'networkidle0', timeout: 40000 });
+      await page.goto(url, { waitUntil: 'networkidle0', timeout: PAGE_LOAD_TIMEOUT_MS });
       await new Promise(r => setTimeout(r, 3000));
 
       // 找到「匯出XLSX檔」按鈕（投資組合區域）
-      const clicked = await page.evaluate(() => {
+      const clicked = await clickAndWaitForDownload(client, () => page.evaluate(() => {
         const btns = Array.from(document.querySelectorAll('button.btn-primary, button.btn'));
         const btn = btns.find(b => /匯出XLSX/.test(b.innerText || b.textContent));
         if (btn) { btn.click(); return btn.innerText.trim(); }
         return null;
-      });
-      console.log(`  click: ${clicked}`);
+      }), t.code);
 
       if (clicked) {
-        await dlP;
         const f = t.code + '.xlsx';
         const named = latestUntaggedFile(dir);
         const tgt = `${t.code}_統一投信.xlsx`;
@@ -123,19 +182,16 @@ async function downloadCapital(dir, page, client) {
   for (const t of targets) {
     console.log(`[群益] ${t.code}: 載入 portfolio`);
     try {
-      const dlP = cdpDownloadPromise(client, 30000);
-      await page.goto(`https://www.capitalfund.com.tw/etf/product/detail/${t.fundId}/portfolio`, { waitUntil: 'networkidle2', timeout: 40000 });
+      await page.goto(`https://www.capitalfund.com.tw/etf/product/detail/${t.fundId}/portfolio`, { waitUntil: 'networkidle2', timeout: PAGE_LOAD_TIMEOUT_MS });
       await new Promise(r => setTimeout(r, 3000));
 
-      const clicked = await page.evaluate(() => {
+      const clicked = await clickAndWaitForDownload(client, () => page.evaluate(() => {
         const btn = Array.from(document.querySelectorAll('button')).find(b => b.textContent.includes('下載資料'));
         if (btn) { btn.click(); return true; }
         return false;
-      });
-      console.log(`  click: ${clicked}`);
+      }), t.code);
 
       if (clicked) {
-        await dlP;
         const std = path.join(dir, `${t.code}.xlsx`);
         const tgt = `${t.code}_群益投信.xlsx`;
         if (fs.existsSync(std)) { fs.renameSync(std, path.join(dir, tgt)); console.log(`  ✅ ${tgt}`); }
@@ -144,7 +200,7 @@ async function downloadCapital(dir, page, client) {
           if (f) { fs.renameSync(path.join(dir, f), path.join(dir, tgt)); console.log(`  ✅ ${tgt} (renamed from ${f})`); }
           else console.warn(`  ⚠️ 群益 ${t.code}: file not found after download`);
         }
-      }
+      } else console.warn(`  Export button not found for ${t.code}`);
     } catch (e) { console.error(`  ❌ 群益 ${t.code}: ${e.message}`); }
   }
 }
