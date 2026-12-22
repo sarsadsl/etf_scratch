@@ -152,14 +152,17 @@ async function downloadFsitc(dir, page, client) {
     const url = `https://www.ezmoney.com.tw/ETF/Fund/Info?fundCode=${t.ezmCode}`;
     console.log(`[統一] ${t.code}: 載入 ${url}`);
     try {
-      await page.goto(url, { waitUntil: 'networkidle0', timeout: PAGE_LOAD_TIMEOUT_MS });
-      await new Promise(r => setTimeout(r, 3000));
+      await page.goto(url, { waitUntil: 'domcontentloaded', timeout: PAGE_LOAD_TIMEOUT_MS });
+      await page.waitForFunction(() => {
+        const btns = Array.from(document.querySelectorAll('button.btn-primary, button.btn'));
+        return btns.some(b => /匯出XLSX/.test(b.innerText || b.textContent) && !b.disabled);
+      }, { timeout: PAGE_LOAD_TIMEOUT_MS });
 
       // 找到「匯出XLSX檔」按鈕（投資組合區域）
       const clicked = await clickAndWaitForDownload(client, () => page.evaluate(() => {
         const btns = Array.from(document.querySelectorAll('button.btn-primary, button.btn'));
         const btn = btns.find(b => /匯出XLSX/.test(b.innerText || b.textContent));
-        if (btn) { btn.click(); return btn.innerText.trim(); }
+        if (btn && !btn.disabled) { btn.click(); return btn.innerText.trim(); }
         return null;
       }), t.code);
 
