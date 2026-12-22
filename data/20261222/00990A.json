@@ -1,0 +1,343 @@
+[
+  {
+    "stockCode": "ANT",
+    "stockName": "ANTHROPIC PBC-CL A",
+    "shares": 387800,
+    "weight": 7.04,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.38,
+    "isNew": false
+  },
+  {
+    "stockCode": "META",
+    "stockName": "META PLATFORMS INC-CLASS A",
+    "shares": 75040,
+    "weight": 6.63,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.03,
+    "isNew": false
+  },
+  {
+    "stockCode": "PLTR",
+    "stockName": "PALANTIR TECHNOLOGIES INC-A",
+    "shares": 230642,
+    "weight": 5.84,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.02,
+    "isNew": false
+  },
+  {
+    "stockCode": "NET",
+    "stockName": "CLOUDFLARE INC - CLASS A",
+    "shares": 119820,
+    "weight": 5.83,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.29,
+    "isNew": false
+  },
+  {
+    "stockCode": "PANW",
+    "stockName": "PALO ALTO NETWORKS INC",
+    "shares": 94440,
+    "weight": 5.69,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.01,
+    "isNew": false
+  },
+  {
+    "stockCode": "GOOGL",
+    "stockName": "ALPHABET INC-CL A",
+    "shares": 159480,
+    "weight": 5.66,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.1,
+    "isNew": false
+  },
+  {
+    "stockCode": "APP",
+    "stockName": "APPLOVIN CORP-CLASS A",
+    "shares": 77840,
+    "weight": 4.72,
+    "diffShares": 7360,
+    "diffSharesPercent": 10.44,
+    "diffWeight": 0.44,
+    "isNew": false
+  },
+  {
+    "stockCode": "CRWD",
+    "stockName": "CROWDSTRIKE HOLDINGS INC - A",
+    "shares": 147063,
+    "weight": 4.6,
+    "diffShares": 15800,
+    "diffSharesPercent": 12.04,
+    "diffWeight": 0.47,
+    "isNew": false
+  },
+  {
+    "stockCode": "BE",
+    "stockName": "BLOOM ENERGY CORP- A",
+    "shares": 177407,
+    "weight": 4.57,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.09,
+    "isNew": false
+  },
+  {
+    "stockCode": "ANET",
+    "stockName": "ARISTA NETWORKS INC",
+    "shares": 154100,
+    "weight": 4.35,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.05,
+    "isNew": false
+  },
+  {
+    "stockCode": "AVGO",
+    "stockName": "BROADCOM INC",
+    "shares": 84680,
+    "weight": 4.14,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.05,
+    "isNew": false
+  },
+  {
+    "stockCode": "AMZN",
+    "stockName": "AMAZON.COM INC",
+    "shares": 118980,
+    "weight": 3.92,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.04,
+    "isNew": false
+  },
+  {
+    "stockCode": "2330",
+    "stockName": "台積電",
+    "shares": 451000,
+    "weight": 3.66,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.09,
+    "isNew": false,
+    "open": 2160,
+    "close": 2195,
+    "changePercent": 3.294117647058824
+  },
+  {
+    "stockCode": "SHOP",
+    "stockName": "SHOPIFY INC - CLASS A",
+    "shares": 123600,
+    "weight": 2.62,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.09,
+    "isNew": false
+  },
+  {
+    "stockCode": "FROG",
+    "stockName": "JFROG LTD",
+    "shares": 170308,
+    "weight": 2.52,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.01,
+    "isNew": false
+  },
+  {
+    "stockCode": "NTSK",
+    "stockName": "NETSKOPE INC-CL A",
+    "shares": 521700,
+    "weight": 2.47,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.06,
+    "isNew": false
+  },
+  {
+    "stockCode": "OKTA",
+    "stockName": "OKTA INC",
+    "shares": 88844,
+    "weight": 2.44,
+    "diffShares": 18000,
+    "diffSharesPercent": 25.41,
+    "diffWeight": 0.48,
+    "isNew": false
+  },
+  {
+    "stockCode": "AMD",
+    "stockName": "ADVANCED MICRO DEVICES",
+    "shares": 38059,
+    "weight": 2.35,
+    "diffShares": -15760,
+    "diffSharesPercent": -29.28,
+    "diffWeight": -1.06,
+    "isNew": false
+  },
+  {
+    "stockCode": "MSFT",
+    "stockName": "MICROSOFT CORP",
+    "shares": 36160,
+    "weight": 2.03,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.01,
+    "isNew": false
+  },
+  {
+    "stockCode": "CSCO",
+    "stockName": "CISCO SYSTEMS INC",
+    "shares": 117996,
+    "weight": 1.9,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.01,
+    "isNew": false
+  },
+  {
+    "stockCode": "FFIV",
+    "stockName": "F5 INC",
+    "shares": 31640,
+    "weight": 1.75,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.02,
+    "isNew": false
+  },
+  {
+    "stockCode": "8996",
+    "stockName": "高力",
+    "shares": 306000,
+    "weight": 1.58,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.03,
+    "isNew": false,
+    "open": 1330,
+    "close": 1395,
+    "changePercent": 2.5735294117647056
+  },
+  {
+    "stockCode": "RBLX",
+    "stockName": "ROBLOX CORP -CLASS A",
+    "shares": 163900,
+    "weight": 1.56,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.11,
+    "isNew": false
+  },
+  {
+    "stockCode": "SNOW",
+    "stockName": "SNOWFLAKE INC",
+    "shares": 42600,
+    "weight": 1.55,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
+    "isNew": false
+  },
+  {
+    "stockCode": "CLS",
+    "stockName": "CELESTICA INC",
+    "shares": 49560,
+    "weight": 1.47,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.02,
+    "isNew": false
+  },
+  {
+    "stockCode": "2454",
+    "stockName": "聯發科",
+    "shares": 81000,
+    "weight": 1.15,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.05,
+    "isNew": false,
+    "open": 3670,
+    "close": 3830,
+    "changePercent": 5.5096418732782375
+  },
+  {
+    "stockCode": "3443",
+    "stockName": "創意",
+    "shares": 45000,
+    "weight": 1.13,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 6985,
+    "close": 6800,
+    "changePercent": 0.591715976331361
+  },
+  {
+    "stockCode": "MU",
+    "stockName": "MICRON TECHNOLOGY INC",
+    "shares": 10405,
+    "weight": 1.02,
+    "diffShares": -6020,
+    "diffSharesPercent": -36.65,
+    "diffWeight": -0.62,
+    "isNew": false
+  },
+  {
+    "stockCode": "SMTC",
+    "stockName": "SEMTECH CORP",
+    "shares": 65800,
+    "weight": 0.99,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.03,
+    "isNew": false
+  },
+  {
+    "stockCode": "ZS",
+    "stockName": "ZSCALER INC",
+    "shares": 28400,
+    "weight": 0.99,
+    "diffShares": 28400,
+    "diffWeight": 0.99,
+    "isNew": true
+  },
+  {
+    "stockCode": "6324",
+    "stockName": "HARMONIC DRIVE SYSTEMS INC",
+    "shares": 132200,
+    "weight": 0.66,
+    "diffShares": 19900,
+    "diffSharesPercent": 17.72,
+    "diffWeight": 0.15,
+    "isNew": false
+  },
+  {
+    "stockCode": "6787",
+    "stockName": "MEIKO ELECTRONICS CO LTD",
+    "shares": 69400,
+    "weight": 0.54,
+    "diffShares": 25100,
+    "diffSharesPercent": 56.66,
+    "diffWeight": 0.18,
+    "isNew": false
+  },
+  {
+    "stockCode": "LITE",
+    "stockName": "LUMENTUM HOLDINGS INC",
+    "shares": 1444,
+    "weight": 0.12,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
+    "isNew": false
+  }
+]
