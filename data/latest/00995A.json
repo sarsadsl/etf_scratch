@@ -4,13 +4,13 @@
     "stockName": "台灣積體電路製造",
     "shares": 145000,
     "weight": 9.35,
-    "diffShares": -3000,
-    "diffSharesPercent": -2.03,
-    "diffWeight": -0.19,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 2125,
-    "close": 2065,
-    "changePercent": -3.7296037296037294
+    "open": 2100,
+    "close": 2120,
+    "changePercent": 2.663438256658596
   },
   {
     "stockCode": "2454",
@@ -19,11 +19,11 @@
     "weight": 7.5,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.16,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 3730,
-    "close": 3510,
-    "changePercent": -5.898123324396782
+    "open": 3600,
+    "close": 3515,
+    "changePercent": 0.14245014245014245
   },
   {
     "stockCode": "3017",
@@ -32,11 +32,11 @@
     "weight": 5.67,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.39,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 2345,
-    "close": 2115,
-    "changePercent": -9.808102345415778
+    "open": 2170,
+    "close": 2325,
+    "changePercent": 9.929078014184398
   },
   {
     "stockCode": "3711",
@@ -47,9 +47,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 526,
-    "close": 496.5,
-    "changePercent": -6.320754716981132
+    "open": 523,
+    "close": 508,
+    "changePercent": 2.3162134944612287
   },
   {
     "stockCode": "2383",
@@ -58,11 +58,11 @@
     "weight": 5.05,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.14,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 3380,
-    "close": 3090,
-    "changePercent": -8.849557522123893
+    "open": 3200,
+    "close": 3250,
+    "changePercent": 5.177993527508091
   },
   {
     "stockCode": "3653",
@@ -71,11 +71,11 @@
     "weight": 4.95,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.34,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 4825,
-    "close": 4480,
-    "changePercent": -9.403437815975733
+    "open": 4580,
+    "close": 4925,
+    "changePercent": 9.933035714285714
   },
   {
     "stockCode": "3443",
@@ -84,24 +84,24 @@
     "weight": 3.53,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.14,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 6700,
-    "close": 6030,
-    "changePercent": -10
+    "open": 6180,
+    "close": 6445,
+    "changePercent": 6.882255389718077
   },
   {
     "stockCode": "2308",
     "stockName": "台達電子工業",
     "shares": 97000,
     "weight": 3.06,
-    "diffShares": 24000,
-    "diffSharesPercent": 32.88,
-    "diffWeight": 0.81,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1080,
-    "close": 990,
-    "changePercent": -6.60377358490566
+    "open": 1035,
+    "close": 1035,
+    "changePercent": 4.545454545454546
   },
   {
     "stockCode": "5274",
@@ -110,8 +110,11 @@
     "weight": 2.88,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.37,
-    "isNew": false
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 10620,
+    "close": 9650,
+    "changePercent": -9.133709981167607
   },
   {
     "stockCode": "3008",
@@ -120,11 +123,11 @@
     "weight": 2.83,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.05,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 4155,
-    "close": 3845,
-    "changePercent": -7.460890493381468
+    "open": 4020,
+    "close": 3870,
+    "changePercent": 0.6501950585175552
   },
   {
     "stockCode": "6669",
@@ -133,11 +136,11 @@
     "weight": 2.56,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.14,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1570,
-    "close": 1545,
-    "changePercent": -4.923076923076923
+    "open": 1575,
+    "close": 1675,
+    "changePercent": 8.414239482200648
   },
   {
     "stockCode": "2345",
@@ -146,11 +149,11 @@
     "weight": 2.42,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.09,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1590,
-    "close": 1495,
-    "changePercent": -9.939759036144578
+    "open": 1500,
+    "close": 1590,
+    "changePercent": 6.354515050167224
   },
   {
     "stockCode": "3037",
@@ -159,24 +162,24 @@
     "weight": 2.36,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.07,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 581,
-    "close": 532,
-    "changePercent": -9.215017064846416
+    "open": 550,
+    "close": 561,
+    "changePercent": 5.451127819548872
   },
   {
     "stockCode": "6285",
     "stockName": "啟碁科技",
     "shares": 255000,
     "weight": 2.16,
-    "diffShares": 46000,
-    "diffSharesPercent": 22.01,
-    "diffWeight": 0.32,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 282,
-    "close": 282,
-    "changePercent": 0.8944543828264758
+    "open": 285,
+    "close": 278.5,
+    "changePercent": -1.2411347517730498
   },
   {
     "stockCode": "6526",
@@ -185,11 +188,11 @@
     "weight": 2.15,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.13,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 925,
-    "close": 904,
-    "changePercent": -2.27027027027027
+    "open": 920,
+    "close": 871,
+    "changePercent": -3.650442477876106
   },
   {
     "stockCode": "3661",
@@ -198,11 +201,11 @@
     "weight": 2.14,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.09,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 4630,
-    "close": 4200,
-    "changePercent": -9.967845659163988
+    "open": 4210,
+    "close": 4125,
+    "changePercent": -1.7857142857142856
   },
   {
     "stockCode": "6271",
@@ -211,21 +214,24 @@
     "weight": 2.13,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.08,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 215.5,
-    "close": 204.5,
-    "changePercent": -6.407322654462242
+    "open": 210,
+    "close": 202,
+    "changePercent": -1.2224938875305624
   },
   {
     "stockCode": "6223",
     "stockName": "旺矽科技",
     "shares": 23000,
     "weight": 2.07,
-    "diffShares": -4000,
-    "diffSharesPercent": -14.81,
-    "diffWeight": -0.43,
-    "isNew": false
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 3010,
+    "close": 2955,
+    "changePercent": -0.5050505050505051
   },
   {
     "stockCode": "6446",
@@ -234,11 +240,11 @@
     "weight": 1.8,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.05,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1350,
-    "close": 1445,
-    "changePercent": 9.056603773584905
+    "open": 1455,
+    "close": 1440,
+    "changePercent": -0.34602076124567477
   },
   {
     "stockCode": "2317",
@@ -247,11 +253,11 @@
     "weight": 1.8,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 224.5,
-    "close": 219.5,
-    "changePercent": -2.6607538802660753
+    "open": 221,
+    "close": 225,
+    "changePercent": 2.5056947608200453
   },
   {
     "stockCode": "8996",
@@ -260,11 +266,11 @@
     "weight": 1.74,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.08,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1245,
-    "close": 1135,
-    "changePercent": -9.920634920634921
+    "open": 1165,
+    "close": 1215,
+    "changePercent": 7.048458149779736
   },
   {
     "stockCode": "3105",
@@ -273,21 +279,24 @@
     "weight": 1.69,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.03,
-    "isNew": false
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 529,
+    "close": 537,
+    "changePercent": 3.667953667953668
   },
   {
     "stockCode": "2357",
     "stockName": "華碩電腦",
     "shares": 66000,
     "weight": 1.58,
-    "diffShares": 21000,
-    "diffSharesPercent": 46.67,
-    "diffWeight": 0.48,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 796,
-    "close": 781,
-    "changePercent": -1.139240506329114
+    "open": 791,
+    "close": 785,
+    "changePercent": 0.5121638924455826
   },
   {
     "stockCode": "1519",
@@ -296,11 +305,11 @@
     "weight": 1.58,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 603,
-    "close": 590,
-    "changePercent": -2.155887230514096
+    "open": 614,
+    "close": 611,
+    "changePercent": 3.5593220338983054
   },
   {
     "stockCode": "3665",
@@ -309,11 +318,11 @@
     "weight": 1.58,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.03,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1255,
-    "close": 1145,
-    "changePercent": -9.486166007905137
+    "open": 1150,
+    "close": 1150,
+    "changePercent": 0.43668122270742354
   },
   {
     "stockCode": "6691",
@@ -322,11 +331,11 @@
     "weight": 1.56,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 592,
-    "close": 571,
-    "changePercent": -2.5597269624573378
+    "open": 583,
+    "close": 575,
+    "changePercent": 0.7005253940455342
   },
   {
     "stockCode": "2368",
@@ -335,11 +344,11 @@
     "weight": 1.42,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.03,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 636,
-    "close": 587,
-    "changePercent": -9.13312693498452
+    "open": 601,
+    "close": 612,
+    "changePercent": 4.258943781942079
   },
   {
     "stockCode": "1560",
@@ -348,11 +357,11 @@
     "weight": 1.34,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.03,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 593,
-    "close": 572,
-    "changePercent": -5.454545454545454
+    "open": 580,
+    "close": 573,
+    "changePercent": 0.17482517482517482
   },
   {
     "stockCode": "3264",
@@ -361,8 +370,11 @@
     "weight": 1.11,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.01,
-    "isNew": false
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 144,
+    "close": 145,
+    "changePercent": 3.571428571428571
   },
   {
     "stockCode": "6147",
@@ -371,8 +383,11 @@
     "weight": 1.06,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.01,
-    "isNew": false
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 134,
+    "close": 132,
+    "changePercent": 2.7237354085603114
   },
   {
     "stockCode": "2449",
@@ -381,36 +396,37 @@
     "weight": 1.02,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 169,
-    "close": 162.5,
-    "changePercent": -4.411764705882353
+    "open": 166.5,
+    "close": 162,
+    "changePercent": -0.3076923076923077
   },
   {
     "stockCode": "2382",
     "stockName": "廣達電腦",
     "shares": 112000,
     "weight": 1.01,
-    "diffShares": 111000,
-    "diffSharesPercent": 11100,
-    "diffWeight": 1,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 285.5,
-    "close": 289.5,
-    "changePercent": 1.0471204188481675
+    "open": 291.5,
+    "close": 296,
+    "changePercent": 2.2452504317789295
   },
   {
     "stockCode": "1216",
     "stockName": "統一企業",
     "shares": 410000,
     "weight": 0.96,
-    "diffShares": 410000,
-    "diffWeight": 0.96,
-    "isNew": true,
-    "open": 77.2,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 76.8,
     "close": 77,
-    "changePercent": -0.2590673575129534
+    "changePercent": 0
   },
   {
     "stockCode": "2885",
@@ -419,11 +435,11 @@
     "weight": 0.87,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 58.9,
-    "close": 57.6,
-    "changePercent": -2.2071307300509337
+    "open": 58.1,
+    "close": 58.1,
+    "changePercent": 0.8680555555555556
   },
   {
     "stockCode": "1326",
@@ -432,23 +448,24 @@
     "weight": 0.73,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 60.3,
-    "close": 59.4,
-    "changePercent": 1.886792452830189
+    "open": 60.7,
+    "close": 60.1,
+    "changePercent": 1.1784511784511784
   },
   {
     "stockCode": "2059",
     "stockName": "川湖科技",
     "shares": 4000,
     "weight": 0.67,
-    "diffShares": 4000,
-    "diffWeight": 0.67,
-    "isNew": true,
-    "open": 5390,
-    "close": 5220,
-    "changePercent": -4.570383912248629
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 5400,
+    "close": 5525,
+    "changePercent": 5.842911877394636
   },
   {
     "stockCode": "6213",
@@ -457,11 +474,11 @@
     "weight": 0.62,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 429,
-    "close": 392,
-    "changePercent": -9.988518943742825
+    "open": 400,
+    "close": 407.5,
+    "changePercent": 3.9540816326530615
   },
   {
     "stockCode": "3702",
@@ -470,11 +487,11 @@
     "weight": 0.6,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 85.5,
-    "close": 87.5,
-    "changePercent": 2.100350058343057
+    "open": 88.8,
+    "close": 94.7,
+    "changePercent": 8.228571428571428
   },
   {
     "stockCode": "2303",
@@ -483,11 +500,11 @@
     "weight": 0.41,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 85.5,
-    "close": 82.1,
-    "changePercent": -4.423748544819558
+    "open": 83.7,
+    "close": 82.3,
+    "changePercent": 0.24360535931790503
   },
   {
     "stockCode": "3529",
@@ -496,8 +513,11 @@
     "weight": 0.34,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
-    "isNew": false
+    "diffWeight": 0,
+    "isNew": false,
+    "open": 3870,
+    "close": 3670,
+    "changePercent": -3.038309114927345
   },
   {
     "stockCode": "4770",
@@ -508,9 +528,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 244,
-    "close": 239,
-    "changePercent": -3.6290322580645165
+    "open": 243.5,
+    "close": 243,
+    "changePercent": 1.6736401673640167
   },
   {
     "stockCode": "2412",
@@ -521,9 +541,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 172.5,
-    "close": 169.5,
-    "changePercent": -1.7391304347826086
+    "open": 169.5,
+    "close": 170,
+    "changePercent": 0.2949852507374631
   },
   {
     "stockCode": "1727",
@@ -532,11 +552,11 @@
     "weight": 0.21,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 59.3,
-    "close": 54.4,
-    "changePercent": -9.484193011647255
+    "open": 54.4,
+    "close": 53.9,
+    "changePercent": -0.9191176470588236
   },
   {
     "stockCode": "2455",
@@ -545,11 +565,11 @@
     "weight": 0.2,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 320,
-    "close": 266.5,
-    "changePercent": -9.966216216216216
+    "open": 276,
+    "close": 267.5,
+    "changePercent": 0.37523452157598497
   },
   {
     "stockCode": "3044",
@@ -560,22 +580,22 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 502,
-    "close": 476.5,
-    "changePercent": -5.079681274900398
+    "open": 481.5,
+    "close": 482,
+    "changePercent": 1.154249737670514
   },
   {
     "stockCode": "8046",
     "stockName": "南亞電路板",
     "shares": 7000,
     "weight": 0.1,
-    "diffShares": -60000,
-    "diffSharesPercent": -89.55,
-    "diffWeight": -0.83,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 488.5,
-    "close": 445,
-    "changePercent": -9.919028340080972
+    "open": 448,
+    "close": 459.5,
+    "changePercent": 3.258426966292135
   },
   {
     "stockCode": "6805",
@@ -586,9 +606,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 1230,
-    "close": 1125,
-    "changePercent": -8.536585365853659
+    "open": 1160,
+    "close": 1200,
+    "changePercent": 6.666666666666667
   },
   {
     "stockCode": "6442",
@@ -599,9 +619,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 988,
-    "close": 889,
-    "changePercent": -9.929078014184398
+    "open": 909,
+    "close": 893,
+    "changePercent": 0.44994375703037126
   },
   {
     "stockCode": "6274",
@@ -611,7 +631,10 @@
     "diffShares": 0,
     "diffSharesPercent": 0,
     "diffWeight": 0,
-    "isNew": false
+    "isNew": false,
+    "open": 511,
+    "close": 520,
+    "changePercent": 2.161100196463654
   },
   {
     "stockCode": "5289",
@@ -621,7 +644,10 @@
     "diffShares": 0,
     "diffSharesPercent": 0,
     "diffWeight": 0,
-    "isNew": false
+    "isNew": false,
+    "open": 840,
+    "close": 813,
+    "changePercent": -2.4009603841536618
   },
   {
     "stockCode": "3231",
@@ -632,9 +658,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 148,
-    "close": 143.5,
-    "changePercent": -3.040540540540541
+    "open": 145.5,
+    "close": 147,
+    "changePercent": 2.4390243902439024
   },
   {
     "stockCode": "3036",
@@ -645,9 +671,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 189,
-    "close": 198,
-    "changePercent": 3.3942558746736298
+    "open": 201,
+    "close": 214.5,
+    "changePercent": 8.333333333333332
   },
   {
     "stockCode": "2472",
@@ -658,9 +684,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 138.5,
-    "close": 131,
-    "changePercent": -5.415162454873646
+    "open": 134,
+    "close": 132.5,
+    "changePercent": 1.1450381679389312
   },
   {
     "stockCode": "2327",
@@ -671,9 +697,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 338,
-    "close": 319,
-    "changePercent": -6.0382916053019144
+    "open": 328,
+    "close": 323,
+    "changePercent": 1.2539184952978055
   },
   {
     "stockCode": "2313",
@@ -684,9 +710,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 182.5,
-    "close": 171,
-    "changePercent": -5.524861878453039
+    "open": 175.5,
+    "close": 178.5,
+    "changePercent": 4.385964912280701
   },
   {
     "stockCode": "2610",
@@ -697,9 +723,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 21.4,
-    "close": 21.05,
-    "changePercent": -2.320185614849188
+    "open": 21.2,
+    "close": 20.95,
+    "changePercent": -0.4750593824228029
   },
   {
     "stockCode": "2886",
@@ -710,9 +736,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 42.2,
+    "open": 42.65,
     "close": 42.7,
-    "changePercent": 1.1848341232227488
+    "changePercent": 0
   },
   {
     "stockCode": "8150",
@@ -723,19 +749,8 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 62.7,
-    "close": 59,
-    "changePercent": -6.497622820919176
-  },
-  {
-    "stockCode": "6510",
-    "stockName": "中華精測科技",
-    "shares": 0,
-    "weight": 0,
-    "diffShares": -54000,
-    "diffWeight": -2.89,
-    "diffSharesPercent": -100,
-    "isNew": false,
-    "isSoldOut": true
+    "open": 61,
+    "close": 59.5,
+    "changePercent": 0.847457627118644
   }
 ]
