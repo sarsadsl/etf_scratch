@@ -3,53 +3,53 @@
     "stockCode": "2330",
     "stockName": "台積電",
     "shares": 9000000,
-    "weight": 17.87,
+    "weight": 17.78,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.29,
+    "diffWeight": -0.09,
     "isNew": false,
-    "open": 2150,
-    "close": 2140,
-    "changePercent": 0.9433962264150944
+    "open": 2135,
+    "close": 2175,
+    "changePercent": 1.6355140186915886
   },
   {
     "stockCode": "2454",
     "stockName": "聯發科",
     "shares": 2180000,
-    "weight": 7.4,
+    "weight": 7.49,
     "diffShares": 0,
     "diffSharesPercent": 0,
     "diffWeight": 0.09,
     "isNew": false,
-    "open": 3610,
-    "close": 3675,
-    "changePercent": 5.755395683453238
+    "open": 3655,
+    "close": 3720,
+    "changePercent": 1.2244897959183674
   },
   {
     "stockCode": "3017",
     "stockName": "奇鋐",
     "shares": 3000000,
-    "weight": 6.68,
+    "weight": 6.57,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.19,
+    "diffWeight": -0.11,
     "isNew": false,
-    "open": 2455,
-    "close": 2510,
-    "changePercent": 3.0800821355236137
+    "open": 2550,
+    "close": 2440,
+    "changePercent": -2.788844621513944
   },
   {
     "stockCode": "3653",
     "stockName": "健策",
     "shares": 1200000,
-    "weight": 6.1,
+    "weight": 6.02,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.06,
+    "diffWeight": -0.08,
     "isNew": false,
-    "open": 5200,
-    "close": 5515,
-    "changePercent": 7.71484375
+    "open": 5515,
+    "close": 5570,
+    "changePercent": 0.9972801450589301
   },
   {
     "stockCode": "3443",
@@ -58,24 +58,24 @@
     "weight": 5.29,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.18,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 6280,
-    "close": 6625,
-    "changePercent": 9.95850622406639
+    "open": 6705,
+    "close": 6855,
+    "changePercent": 3.471698113207547
   },
   {
     "stockCode": "2383",
     "stockName": "台光電",
     "shares": 1620000,
-    "weight": 5.05,
+    "weight": 5.02,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.07,
+    "diffWeight": -0.03,
     "isNew": false,
-    "open": 3315,
-    "close": 3465,
-    "changePercent": 8.791208791208792
+    "open": 3400,
+    "close": 3415,
+    "changePercent": -1.443001443001443
   },
   {
     "stockCode": "3037",
@@ -84,24 +84,37 @@
     "weight": 4.39,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.16,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 575,
-    "close": 608,
-    "changePercent": 9.945750452079565
+    "open": 623,
+    "close": 631,
+    "changePercent": 3.7828947368421053
   },
   {
     "stockCode": "6669",
     "stockName": "緯穎",
     "shares": 2570956,
-    "weight": 3.87,
+    "weight": 3.73,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.02,
+    "diffWeight": -0.14,
     "isNew": false,
-    "open": 1620,
-    "close": 1640,
-    "changePercent": 3.4700315457413247
+    "open": 1605,
+    "close": 1650,
+    "changePercent": 0.6097560975609756
+  },
+  {
+    "stockCode": "2345",
+    "stockName": "智邦",
+    "shares": 1825000,
+    "weight": 3.14,
+    "diffShares": 25000,
+    "diffSharesPercent": 1.39,
+    "diffWeight": 0.34,
+    "isNew": false,
+    "open": 1675,
+    "close": 1705,
+    "changePercent": -0.29239766081871343
   },
   {
     "stockCode": "3711",
@@ -110,24 +123,11 @@
     "weight": 3.12,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.04,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 515,
-    "close": 520,
-    "changePercent": 4.417670682730924
-  },
-  {
-    "stockCode": "2345",
-    "stockName": "智邦",
-    "shares": 1800000,
-    "weight": 2.8,
-    "diffShares": 70000,
-    "diffSharesPercent": 4.05,
-    "diffWeight": 0.1,
-    "isNew": false,
-    "open": 1650,
-    "close": 1710,
-    "changePercent": 4.587155963302752
+    "open": 512,
+    "close": 514,
+    "changePercent": -1.153846153846154
   },
   {
     "stockCode": "6223",
@@ -136,102 +136,115 @@
     "weight": 2.79,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.07,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 3130,
-    "close": 3060,
-    "changePercent": -2.2364217252396164
-  },
-  {
-    "stockCode": "1303",
-    "stockName": "南亞",
-    "shares": 13100000,
-    "weight": 2.32,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0.05,
-    "isNew": false,
-    "open": 184.5,
-    "close": 190,
-    "changePercent": 5.263157894736842
+    "open": 2970,
+    "close": 3040,
+    "changePercent": -0.6535947712418301
   },
   {
     "stockCode": "8996",
     "stockName": "高力",
     "shares": 1880000,
-    "weight": 2.17,
+    "weight": 2.18,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.03,
+    "diffWeight": 0.01,
     "isNew": false,
-    "open": 1170,
-    "close": 1245,
-    "changePercent": 9.691629955947137
+    "open": 1255,
+    "close": 1265,
+    "changePercent": 1.6064257028112447
   },
   {
-    "stockCode": "5274",
-    "stockName": "信驊",
-    "shares": 195500,
-    "weight": 1.74,
+    "stockCode": "1303",
+    "stockName": "南亞",
+    "shares": 13100000,
+    "weight": 2.18,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.04,
+    "diffWeight": -0.14,
     "isNew": false,
-    "open": 9905,
-    "close": 9725,
-    "changePercent": -2.7013506753376686
+    "open": 188.5,
+    "close": 194,
+    "changePercent": 2.1052631578947367
   },
   {
     "stockCode": "3008",
     "stockName": "大立光",
     "shares": 450000,
-    "weight": 1.73,
+    "weight": 1.8,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.02,
+    "diffWeight": 0.07,
     "isNew": false,
-    "open": 4130,
-    "close": 4255,
-    "changePercent": 4.80295566502463
+    "open": 4270,
+    "close": 4210,
+    "changePercent": -1.0575793184488838
+  },
+  {
+    "stockCode": "5274",
+    "stockName": "信驊",
+    "shares": 195500,
+    "weight": 1.78,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0.04,
+    "isNew": false,
+    "open": 9620,
+    "close": 9915,
+    "changePercent": 1.9537275064267352
   },
   {
     "stockCode": "3661",
     "stockName": "世芯-KY",
     "shares": 400000,
-    "weight": 1.43,
+    "weight": 1.46,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0.02,
+    "diffWeight": 0.03,
     "isNew": false,
-    "open": 3935,
-    "close": 3855,
-    "changePercent": 1.1811023622047243
+    "open": 3820,
+    "close": 3920,
+    "changePercent": 1.6861219195849546
   },
   {
     "stockCode": "2327",
     "stockName": "國巨",
     "shares": 4400000,
-    "weight": 1.36,
+    "weight": 1.35,
     "diffShares": 0,
     "diffSharesPercent": 0,
     "diffWeight": -0.01,
     "isNew": false,
     "open": 334.5,
-    "close": 341,
-    "changePercent": 4.281345565749235
+    "close": 338.5,
+    "changePercent": -0.7331378299120235
   },
   {
     "stockCode": "2313",
     "stockName": "華通",
     "shares": 6200000,
-    "weight": 1.05,
+    "weight": 1.04,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.03,
+    "diffWeight": -0.01,
     "isNew": false,
-    "open": 177.5,
-    "close": 190,
-    "changePercent": 8.262108262108262
+    "open": 187,
+    "close": 186,
+    "changePercent": -2.1052631578947367
+  },
+  {
+    "stockCode": "2379",
+    "stockName": "瑞昱",
+    "shares": 850000,
+    "weight": 0.75,
+    "diffShares": 100000,
+    "diffSharesPercent": 13.33,
+    "diffWeight": 0.12,
+    "isNew": false,
+    "open": 920,
+    "close": 917,
+    "changePercent": 0.7692307692307693
   },
   {
     "stockCode": "2317",
@@ -240,37 +253,24 @@
     "weight": 0.7,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 226,
-    "close": 229,
-    "changePercent": 2.690582959641256
+    "open": 227,
+    "close": 225.5,
+    "changePercent": -1.5283842794759825
   },
   {
     "stockCode": "2891",
     "stockName": "中信金",
     "shares": 12500000,
-    "weight": 0.67,
-    "diffShares": 1000000,
-    "diffSharesPercent": 8.7,
-    "diffWeight": 0.07,
+    "weight": 0.66,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.01,
     "isNew": false,
-    "open": 56.3,
-    "close": 57.4,
-    "changePercent": 3.0520646319569122
-  },
-  {
-    "stockCode": "2379",
-    "stockName": "瑞昱",
-    "shares": 750000,
-    "weight": 0.63,
-    "diffShares": 100000,
-    "diffSharesPercent": 15.38,
-    "diffWeight": 0.09,
-    "isNew": false,
-    "open": 873,
-    "close": 910,
-    "changePercent": 2.247191011235955
+    "open": 57.5,
+    "close": 58.3,
+    "changePercent": 1.5679442508710801
   },
   {
     "stockCode": "2882",
@@ -281,9 +281,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 94.3,
-    "close": 94.3,
-    "changePercent": 1.5069967707212055
+    "open": 93.8,
+    "close": 94.7,
+    "changePercent": 0.4241781548250266
   },
   {
     "stockCode": "1560",
@@ -292,37 +292,50 @@
     "weight": 0.59,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 584,
-    "close": 595,
-    "changePercent": 4.385964912280701
+    "open": 588,
+    "close": 587,
+    "changePercent": -1.3445378151260505
   },
   {
     "stockCode": "3036",
     "stockName": "文曄",
     "shares": 2700000,
-    "weight": 0.51,
+    "weight": 0.5,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.03,
+    "diffWeight": -0.01,
     "isNew": false,
-    "open": 221,
-    "close": 217.5,
-    "changePercent": -2.9017857142857144
+    "open": 214,
+    "close": 207,
+    "changePercent": -4.827586206896552
+  },
+  {
+    "stockCode": "2049",
+    "stockName": "上銀",
+    "shares": 1200000,
+    "weight": 0.44,
+    "diffShares": 200000,
+    "diffSharesPercent": 20,
+    "diffWeight": 0.09,
+    "isNew": false,
+    "open": 397,
+    "close": 386,
+    "changePercent": -3.015075376884422
   },
   {
     "stockCode": "2360",
     "stockName": "致茂",
     "shares": 500000,
-    "weight": 0.43,
+    "weight": 0.44,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": 0,
+    "diffWeight": 0.01,
     "isNew": false,
-    "open": 915,
-    "close": 934,
-    "changePercent": 5.2987598647125145
+    "open": 946,
+    "close": 940,
+    "changePercent": 0.6423982869379015
   },
   {
     "stockCode": "6515",
@@ -331,24 +344,11 @@
     "weight": 0.41,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.02,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 2715,
-    "close": 2750,
-    "changePercent": 3.7735849056603774
-  },
-  {
-    "stockCode": "2049",
-    "stockName": "上銀",
-    "shares": 1000000,
-    "weight": 0.35,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": -0.01,
-    "isNew": false,
-    "open": 389,
-    "close": 398,
-    "changePercent": 3.5110533159947983
+    "open": 2710,
+    "close": 2645,
+    "changePercent": -3.8181818181818183
   },
   {
     "stockCode": "3044",
@@ -359,9 +359,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 488,
-    "close": 499,
-    "changePercent": 3.850156087408949
+    "open": 490,
+    "close": 500,
+    "changePercent": 0.2004008016032064
   },
   {
     "stockCode": "2881",
@@ -372,9 +372,22 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 123,
-    "close": 126.5,
-    "changePercent": 3.2653061224489797
+    "open": 124.5,
+    "close": 128,
+    "changePercent": 1.185770750988142
+  },
+  {
+    "stockCode": "6505",
+    "stockName": "台塑化",
+    "shares": 1900000,
+    "weight": 0.14,
+    "diffShares": 1000000,
+    "diffSharesPercent": 111.11,
+    "diffWeight": 0.07,
+    "isNew": false,
+    "open": 76.5,
+    "close": 82.1,
+    "changePercent": 5.2564102564102555
   },
   {
     "stockCode": "1519",
@@ -385,22 +398,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 612,
-    "close": 671,
-    "changePercent": 10
-  },
-  {
-    "stockCode": "2883",
-    "stockName": "凱基金",
-    "shares": 4000000,
-    "weight": 0.11,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0,
-    "isNew": false,
-    "open": 28.7,
-    "close": 28.95,
-    "changePercent": 1.9366197183098595
+    "open": 673,
+    "close": 650,
+    "changePercent": -3.129657228017884
   },
   {
     "stockCode": "2059",
@@ -411,22 +411,35 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 5905,
-    "close": 6455,
-    "changePercent": 9.965928449744462
+    "open": 6465,
+    "close": 6250,
+    "changePercent": -3.1758326878388843
+  },
+  {
+    "stockCode": "2883",
+    "stockName": "凱基金",
+    "shares": 4000000,
+    "weight": 0.1,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": -0.01,
+    "isNew": false,
+    "open": 28.85,
+    "close": 29.3,
+    "changePercent": 1.2089810017271156
   },
   {
     "stockCode": "8069",
     "stockName": "元太",
     "shares": 700000,
-    "weight": 0.09,
+    "weight": 0.1,
     "diffShares": 0,
     "diffSharesPercent": 0,
-    "diffWeight": -0.01,
+    "diffWeight": 0.01,
     "isNew": false,
-    "open": 150,
-    "close": 147,
-    "changePercent": -2
+    "open": 145.5,
+    "close": 149.5,
+    "changePercent": 1.7006802721088436
   },
   {
     "stockCode": "3533",
@@ -437,22 +450,22 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 1750,
-    "close": 1735,
-    "changePercent": 0.5797101449275363
+    "open": 1735,
+    "close": 1760,
+    "changePercent": 1.440922190201729
   },
   {
-    "stockCode": "6505",
-    "stockName": "台塑化",
-    "shares": 900000,
-    "weight": 0.07,
-    "diffShares": 600000,
-    "diffSharesPercent": 200,
-    "diffWeight": 0.05,
+    "stockCode": "5289",
+    "stockName": "宜鼎",
+    "shares": 110000,
+    "weight": 0.08,
+    "diffShares": 60000,
+    "diffSharesPercent": 120,
+    "diffWeight": 0.04,
     "isNew": false,
-    "open": 74.4,
-    "close": 78,
-    "changePercent": 6.412005457025921
+    "open": 774,
+    "close": 796,
+    "changePercent": 0.8871989860583016
   },
   {
     "stockCode": "6187",
@@ -463,9 +476,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 632,
-    "close": 624,
-    "changePercent": -2.3474178403755865
+    "open": 605,
+    "close": 625,
+    "changePercent": 0.16025641025641024
   },
   {
     "stockCode": "2395",
@@ -476,9 +489,22 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 828,
-    "close": 838,
-    "changePercent": 3.970223325062035
+    "open": 826,
+    "close": 805,
+    "changePercent": -3.9379474940334127
+  },
+  {
+    "stockCode": "8299",
+    "stockName": "群聯",
+    "shares": 30000,
+    "weight": 0.05,
+    "diffShares": 20000,
+    "diffSharesPercent": 200,
+    "diffWeight": 0.03,
+    "isNew": false,
+    "open": 1780,
+    "close": 1845,
+    "changePercent": 2.21606648199446
   },
   {
     "stockCode": "2308",
@@ -489,9 +515,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 1080,
-    "close": 1100,
-    "changePercent": 5.263157894736842
+    "open": 1085,
+    "close": 1090,
+    "changePercent": -0.9090909090909091
   },
   {
     "stockCode": "2455",
@@ -502,9 +528,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 261,
-    "close": 284,
-    "changePercent": 9.864603481624759
+    "open": 281,
+    "close": 283,
+    "changePercent": -0.35211267605633806
   },
   {
     "stockCode": "1717",
@@ -515,22 +541,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 46.75,
-    "close": 47.6,
-    "changePercent": 3.7037037037037033
-  },
-  {
-    "stockCode": "5289",
-    "stockName": "宜鼎",
-    "shares": 50000,
-    "weight": 0.04,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0,
-    "isNew": false,
-    "open": 795,
-    "close": 789,
-    "changePercent": -1.375
+    "open": 46.85,
+    "close": 47.4,
+    "changePercent": -0.42016806722689076
   },
   {
     "stockCode": "3105",
@@ -541,9 +554,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 573,
-    "close": 566,
-    "changePercent": -1.9064124783362217
+    "open": 551,
+    "close": 562,
+    "changePercent": -0.7067137809187279
   },
   {
     "stockCode": "5347",
@@ -555,8 +568,8 @@
     "diffWeight": 0,
     "isNew": false,
     "open": 118.5,
-    "close": 120.5,
-    "changePercent": 0
+    "close": 118,
+    "changePercent": -2.0746887966804977
   },
   {
     "stockCode": "6271",
@@ -567,35 +580,22 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 201,
+    "open": 206.5,
     "close": 207,
-    "changePercent": 5.612244897959184
-  },
-  {
-    "stockCode": "8299",
-    "stockName": "群聯",
-    "shares": 10000,
-    "weight": 0.02,
-    "diffShares": 0,
-    "diffSharesPercent": 0,
-    "diffWeight": 0,
-    "isNew": false,
-    "open": 1785,
-    "close": 1805,
-    "changePercent": 1.1204481792717087
+    "changePercent": 0
   },
   {
     "stockCode": "6805",
     "stockName": "富世達",
     "shares": 1000,
     "weight": 0,
-    "diffShares": -159000,
-    "diffSharesPercent": -99.38,
-    "diffWeight": -0.19,
+    "diffShares": 0,
+    "diffSharesPercent": 0,
+    "diffWeight": 0,
     "isNew": false,
-    "open": 1230,
-    "close": 1335,
-    "changePercent": 9.876543209876543
+    "open": 1335,
+    "close": 1325,
+    "changePercent": -0.7490636704119851
   },
   {
     "stockCode": "6278",
@@ -607,8 +607,8 @@
     "diffWeight": 0,
     "isNew": false,
     "open": 157,
-    "close": 159,
-    "changePercent": 2.2508038585209005
+    "close": 156,
+    "changePercent": -1.8867924528301887
   },
   {
     "stockCode": "6239",
@@ -619,9 +619,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 191,
-    "close": 197,
-    "changePercent": 6.199460916442049
+    "open": 195,
+    "close": 195,
+    "changePercent": -1.015228426395939
   },
   {
     "stockCode": "2303",
@@ -632,9 +632,9 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 83.1,
-    "close": 84.8,
-    "changePercent": 3.921568627450981
+    "open": 84,
+    "close": 84,
+    "changePercent": -0.9433962264150945
   },
   {
     "stockCode": "2301",
@@ -645,8 +645,8 @@
     "diffSharesPercent": 0,
     "diffWeight": 0,
     "isNew": false,
-    "open": 223,
-    "close": 230,
-    "changePercent": 6.728538283062645
+    "open": 228,
+    "close": 226,
+    "changePercent": -1.7391304347826086
   }
 ]
